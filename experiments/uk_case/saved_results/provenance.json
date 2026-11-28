@@ -1,0 +1,866 @@
+[
+  {
+    "job_id": "legal_only_main__baseline",
+    "sha256": "ad1b25b4af0856a694cc980c22899407314a0685c2533aba8d6d2a243b57f76d"
+  },
+  {
+    "job_id": "legal_only_main__price_075",
+    "sha256": "33373e72869f9f03dba6e312adaa52f6deaf621045eb9746a6e4e82fc3ee21bc"
+  },
+  {
+    "job_id": "legal_only_main__price_125",
+    "sha256": "91ba6b7553a81b0e2084cbdf07f1e382e7aa406b519b934d6094291d26285dc0"
+  },
+  {
+    "job_id": "legal_only_main__coverage_anchor",
+    "sha256": "ec4fa24cf36b953eab01e61a6bebae652027e6fdb1750956366d228bbdf68071"
+  },
+  {
+    "job_id": "legal_only_main__coordination_half",
+    "sha256": "64aa3006e58582004c21c8680a04207bcd563879b87e11cf64ecdf73fd2f29ab"
+  },
+  {
+    "job_id": "legal_only_main__unified_5",
+    "sha256": "5aa76e302d1cca829f49e81dc4f45dea9ff9b70c316a098c5c0631361926b7a9"
+  },
+  {
+    "job_id": "legal_only_main__unified_10",
+    "sha256": "1f2cd92cb205d3dcde85a5703a5f61b7b89d8d16152eec3deb935f0aced4880e"
+  },
+  {
+    "job_id": "legal_only_main__unified_15",
+    "sha256": "f9ab3905827a0692f4fbae9e103b4d114ca277adef018d8a7cd7ad5c097025de"
+  },
+  {
+    "job_id": "legal_only_main__unified_20",
+    "sha256": "628c015e20f6897116a11a867a339ce226f04de722beba57d39bbed1b1012a87"
+  },
+  {
+    "job_id": "unrestricted_reference_main__baseline",
+    "sha256": "f45e5ce618e6d87f9e360ad14460215a72c3e718c870535b1c537608cb99a23f"
+  },
+  {
+    "job_id": "unrestricted_reference_main__price_075",
+    "sha256": "b5963aae89d76f32dc9055bf1e0b2cd2f558e99c0b5167f72fb4b689ad82c7d0"
+  },
+  {
+    "job_id": "unrestricted_reference_main__price_125",
+    "sha256": "e495f6b123d7186e1c8e53b71883ccac57b99f1c82956e0c444b12803e62f1b4"
+  },
+  {
+    "job_id": "unrestricted_reference_main__coverage_anchor",
+    "sha256": "e9cca1fe242772278d57ace98597a16ea25b0eb8db9de7311c2203fdff8e2780"
+  },
+  {
+    "job_id": "unrestricted_reference_main__coordination_half",
+    "sha256": "a15a47303bc6d81c43526ef64896a601bce0d8952a5ad6dfb08099d9c3efa3df"
+  },
+  {
+    "job_id": "unrestricted_reference_main__unified_5",
+    "sha256": "f8d6a972d051009a6b29c64e687ead21bb2b5027363d5c8496dfad44e6b8c9b6"
+  },
+  {
+    "job_id": "unrestricted_reference_main__unified_10",
+    "sha256": "5fb196258623fbab8a43197b61c881e1efaacf9fa6a343ac7027ac561803bf7b"
+  },
+  {
+    "job_id": "unrestricted_reference_main__unified_15",
+    "sha256": "2bc8004eadf84dbfd844eb50f7156bc1eb0d97d1d64c60724631039701af2381"
+  },
+  {
+    "job_id": "unrestricted_reference_main__unified_20",
+    "sha256": "670cca55738eb75e74af9979b2711ce35f1f1f8cfb39330b297df7822953a2f5"
+  },
+  {
+    "job_id": "ad_intolerant_main__baseline",
+    "sha256": "fe2ce902928fd9e73522ed1b851c5ecd640fa558f833dca93944282e8f624bec"
+  },
+  {
+    "job_id": "ad_intolerant_main__price_075",
+    "sha256": "9821f7621b2c472fcd7ce7d42ae4e9f8965e4d09c087a1326533912e41dcac7a"
+  },
+  {
+    "job_id": "ad_intolerant_main__price_125",
+    "sha256": "50c8f21c9137de0954f4e7c8047ff3996f19dfaef01ab2c6e753e99869c445c6"
+  },
+  {
+    "job_id": "ad_intolerant_main__coverage_anchor",
+    "sha256": "b093e2e8af1e16d66e57cb999cfd0384d6a9ed257b41a65aaf70fbf88e9994cf"
+  },
+  {
+    "job_id": "ad_intolerant_main__coordination_half",
+    "sha256": "90d25d738c18c5a9e15bd5df9382c843d1379d5e91785e1f64f8ac8d48d80a85"
+  },
+  {
+    "job_id": "ad_intolerant_main__unified_5",
+    "sha256": "e922bf2a5af169a3ec175c512b612f29ba2ebe5c8e75a71036546355c205abed"
+  },
+  {
+    "job_id": "ad_intolerant_main__unified_10",
+    "sha256": "09e444dee0e51f44a545f4fa9e860b318006e77ee9eac7bfd6115b7e878758eb"
+  },
+  {
+    "job_id": "ad_intolerant_main__unified_15",
+    "sha256": "33bb504480d975be61b566a0f497856518005adb17016f72646b1d702e61fc15"
+  },
+  {
+    "job_id": "ad_intolerant_main__unified_20",
+    "sha256": "15ee649ea3992b3b641adc81691b6aac43c1bb53b9bf37829fc8653cadbe80a2"
+  },
+  {
+    "job_id": "oat_budget_gbp_10p00__baseline",
+    "sha256": "0e815b7f7dcd11a3cdd348b09be661894d9330638c5dabf86c1b7945cf2dd3fe"
+  },
+  {
+    "job_id": "oat_budget_gbp_10p00__price_075",
+    "sha256": "16fee1ef4c5615ba6a0ac722a6e2ddae140a029c573c4901aafab1da3baa34d2"
+  },
+  {
+    "job_id": "oat_budget_gbp_10p00__price_125",
+    "sha256": "254730ea2d307284c96ab3455e4dd3caeb24ba641a628624add50893351592ba"
+  },
+  {
+    "job_id": "oat_budget_gbp_10p00__coverage_anchor",
+    "sha256": "5ae6b5d276dcd4eed3c62aa08ed3b0dabbbeeb3859dd7493ad3fb3e3f90ef5f5"
+  },
+  {
+    "job_id": "oat_budget_gbp_10p00__coordination_half",
+    "sha256": "275fb155e11332e6591134058f2ab6f965f605b92b5a03a1162650a866e28629"
+  },
+  {
+    "job_id": "oat_budget_gbp_10p00__unified_5",
+    "sha256": "a6ce6b339a670b1c58f819bee2a9b9c8e3244435e703b3d7183a29cc02004fe3"
+  },
+  {
+    "job_id": "oat_budget_gbp_10p00__unified_10",
+    "sha256": "c7a0f07b2c240b04c7d43676ecbe78331102f6d65ed203188fe925a57ec063c4"
+  },
+  {
+    "job_id": "oat_budget_gbp_10p00__unified_15",
+    "sha256": "330acc659a3e5c343dfff168ca2381e25405b640ae2a01777f449cd34961aa76"
+  },
+  {
+    "job_id": "oat_budget_gbp_10p00__unified_20",
+    "sha256": "1e620950ab798ced0a014f0ea7c19435be6613cba42f8974706fb3a8f9dbca4f"
+  },
+  {
+    "job_id": "oat_budget_gbp_30p00__baseline",
+    "sha256": "32c5a0d3a2e0c49a2b0fe98e46ac0f3a0ac0e087fddcb509d2f6b9b8ea0921c2"
+  },
+  {
+    "job_id": "oat_budget_gbp_30p00__price_075",
+    "sha256": "1383af5203507b204a31ddeadf349847c3dc67853920bec8310120bc28a24961"
+  },
+  {
+    "job_id": "oat_budget_gbp_30p00__price_125",
+    "sha256": "567e3ffde340cae573e9b629b167098a107c9cd10bae221fb12c6775932dbb04"
+  },
+  {
+    "job_id": "oat_budget_gbp_30p00__coverage_anchor",
+    "sha256": "302b516dd053acd5c9f97ba3f70611f5ddf8484f079bd724c07cd5c8e0154cb2"
+  },
+  {
+    "job_id": "oat_budget_gbp_30p00__coordination_half",
+    "sha256": "9a78dac50c44301238b18ac8e363378b9c0ea221954194a75bb5d585eacafe4b"
+  },
+  {
+    "job_id": "oat_budget_gbp_30p00__unified_5",
+    "sha256": "dfcde7f02a36bedd56c0ac0dfd5c3f86cdf2c356afe0bcafebf4713b0250711c"
+  },
+  {
+    "job_id": "oat_budget_gbp_30p00__unified_10",
+    "sha256": "8436d86c73ea6771317a0398e4ff7c232b42bc619f89f069b144edc81c5547fd"
+  },
+  {
+    "job_id": "oat_budget_gbp_30p00__unified_15",
+    "sha256": "e27f10c247e051ac3f02d9be8ca6b3fe2576fe69e39cd819ed02dd811e95317c"
+  },
+  {
+    "job_id": "oat_budget_gbp_30p00__unified_20",
+    "sha256": "9f11243861a39e7824cbd272a80eddc52eca69d96919cb596dbb2cdb275121fe"
+  },
+  {
+    "job_id": "oat_budget_gbp_50p00__baseline",
+    "sha256": "881fa74725bb33566ddd222e44624d23fa063e88b7b30fff11b13d4812292bef"
+  },
+  {
+    "job_id": "oat_budget_gbp_50p00__price_075",
+    "sha256": "3d6a1f6eabf47efc088449b3d9a3acbb50d1196fc154886d58e8359ee3947130"
+  },
+  {
+    "job_id": "oat_budget_gbp_50p00__price_125",
+    "sha256": "7b06571d59407b077eae1b0a317400b5ab2e32904000ef38bf18773281eb6b35"
+  },
+  {
+    "job_id": "oat_budget_gbp_50p00__coverage_anchor",
+    "sha256": "e5566651e179a960ac0d1ac121b76bca825d882cb05de66b779d86b74b814222"
+  },
+  {
+    "job_id": "oat_budget_gbp_50p00__coordination_half",
+    "sha256": "69dc3a8a101cf36cd220db2db1c8cb6ecee433e54bd3eacf4cfca194a6043523"
+  },
+  {
+    "job_id": "oat_budget_gbp_50p00__unified_5",
+    "sha256": "1dc9e96e3f191420d7725e8b0a79ba7917ea821c2d36452c0e8eec54d8a465ce"
+  },
+  {
+    "job_id": "oat_budget_gbp_50p00__unified_10",
+    "sha256": "b692601933e4d325523b874c5af27509daca9057380159adcdf664b5ebc4aac7"
+  },
+  {
+    "job_id": "oat_budget_gbp_50p00__unified_15",
+    "sha256": "3e22daa59cb9c91a98dc9576f1ba595d66ed27cb6c92f955f18a3ec9460055d6"
+  },
+  {
+    "job_id": "oat_budget_gbp_50p00__unified_20",
+    "sha256": "8b74eb444014f8f0868b5e8cf5d1a05e7033c49868881c7b831e72f2b7f52aae"
+  },
+  {
+    "job_id": "oat_request_value_5__baseline",
+    "sha256": "084a3382d60df7c5045b3fc81a06be12369f9444976d11475d9b298d6f4e6850"
+  },
+  {
+    "job_id": "oat_request_value_5__price_075",
+    "sha256": "0565b2ef9cc52125e6de811ebaca999d4a7b870db229962864d77ba07b28bd98"
+  },
+  {
+    "job_id": "oat_request_value_5__price_125",
+    "sha256": "fcc421b2d1bbefacf06b8d7fc99fb87a4375425e1489520e544e7b68524c8d24"
+  },
+  {
+    "job_id": "oat_request_value_5__coverage_anchor",
+    "sha256": "4975c60679eb76fa584c6cd0ce94db9891c754db6b7b30d0a1effc2670f6ff52"
+  },
+  {
+    "job_id": "oat_request_value_5__coordination_half",
+    "sha256": "db52cdc9aa783b525dbf5507d74933a45b474483cb1f834603b04c50438fe0b7"
+  },
+  {
+    "job_id": "oat_request_value_5__unified_5",
+    "sha256": "b633006c3e4bb19aaf746213b47ab5faee9159a61b812cb5be48742c8fabdc5c"
+  },
+  {
+    "job_id": "oat_request_value_5__unified_10",
+    "sha256": "6e4bc680be54da67d45b449ff97d26f78e1f5d05772d3477af14502d96aa60f2"
+  },
+  {
+    "job_id": "oat_request_value_5__unified_15",
+    "sha256": "eba1ef3b9627f21053165e27de0722def1aeeb3348b463dd9cbe10deef93c676"
+  },
+  {
+    "job_id": "oat_request_value_5__unified_20",
+    "sha256": "f9c3baa8539a45936dda28879c15e2841e6dee6756e2e983fed805d11a5b682f"
+  },
+  {
+    "job_id": "oat_request_value_20__baseline",
+    "sha256": "a04c46d431179393f407ae607e0a8d7654ba303e4aad424b557b91d54a7be070"
+  },
+  {
+    "job_id": "oat_request_value_20__price_075",
+    "sha256": "19c80685dc9b7635b4858a2e98d949e6ed4f172a6cb70ccfcb9e4c1b87e891e8"
+  },
+  {
+    "job_id": "oat_request_value_20__price_125",
+    "sha256": "f6e6c6ae6451fbd9a847b27706e752e951392a60d6ffc01a6a634323cf102aa1"
+  },
+  {
+    "job_id": "oat_request_value_20__coverage_anchor",
+    "sha256": "cc0af045b97d23bb96f58cffb8053ee2cabc268fe5f57108b66b4fc44b0410af"
+  },
+  {
+    "job_id": "oat_request_value_20__coordination_half",
+    "sha256": "500fcba34a887a0fb3261a4fdd2a1e0aa285665a404f63e2e4acf0927a4ef9b3"
+  },
+  {
+    "job_id": "oat_request_value_20__unified_5",
+    "sha256": "3b4d74b9dbef48bf860027408a861ffe259c98d7bb0e9ba0bbe1edf59870018f"
+  },
+  {
+    "job_id": "oat_request_value_20__unified_10",
+    "sha256": "692bd5e55274ad3d96254e9fcb1f97980f01a3141cdd8a2165d0db8897884651"
+  },
+  {
+    "job_id": "oat_request_value_20__unified_15",
+    "sha256": "a90db96b1e34eb3d456dbc1ee83c3b1a5dde4b409ad7a1744baed7b2c08186fb"
+  },
+  {
+    "job_id": "oat_request_value_20__unified_20",
+    "sha256": "a0b6ee0f42a9e936e620a30739864f38e3d07e6081b2948ed26f844bfdbe9e7c"
+  },
+  {
+    "job_id": "oat_money_weight_0p5__baseline",
+    "sha256": "fc47976c012bcd43941e490b33ea1a5a09649706e219621d976d52de4d3bb5d1"
+  },
+  {
+    "job_id": "oat_money_weight_0p5__price_075",
+    "sha256": "8a696cf32c072afa2d31979d7a2749925c9212f842717646907ebde1b88dce2f"
+  },
+  {
+    "job_id": "oat_money_weight_0p5__price_125",
+    "sha256": "afea5c1b457b1a202b28f6455d72dea6706eae29c40539bda95e1ffb6e1de02f"
+  },
+  {
+    "job_id": "oat_money_weight_0p5__coverage_anchor",
+    "sha256": "5d3870aacc16eda0d120b4da1b3963c73fe8c319ef84602de52c5a0671e75abd"
+  },
+  {
+    "job_id": "oat_money_weight_0p5__coordination_half",
+    "sha256": "09e6d6204dd9556701650642f8a1ee5e5fbeaf4c52b8e71fa39223812046147c"
+  },
+  {
+    "job_id": "oat_money_weight_0p5__unified_5",
+    "sha256": "e90634db7eb3da198bdfe303b7e15d1854a3dde7a23a14716ed00705b243df96"
+  },
+  {
+    "job_id": "oat_money_weight_0p5__unified_10",
+    "sha256": "03bd16081d0f6d14b203f5808281b205835aeff6573f48ef8454c164b4e52063"
+  },
+  {
+    "job_id": "oat_money_weight_0p5__unified_15",
+    "sha256": "dd506a88d280b2faa7ed5478bb5f2292ff6fd1a07bffa13da41c2c1689da827e"
+  },
+  {
+    "job_id": "oat_money_weight_0p5__unified_20",
+    "sha256": "1e9c9c1a36d42a7bde0175954b5ec7eb8115b0b2b0d19ba0dfa5c087dfc35479"
+  },
+  {
+    "job_id": "oat_money_weight_2__baseline",
+    "sha256": "2e3b7051c55296762db7e9eab5b63bf1d243095c76614fe08d029d31653e378b"
+  },
+  {
+    "job_id": "oat_money_weight_2__price_075",
+    "sha256": "98b9cf9bb8594e8f7fdb467fc29ce28995b297aeb4ec5d20843b56fa115e13d9"
+  },
+  {
+    "job_id": "oat_money_weight_2__price_125",
+    "sha256": "13b70b30576bf2a1cefeb85f45b3bb02bf816bdd7bd50afc5764a68caba27921"
+  },
+  {
+    "job_id": "oat_money_weight_2__coverage_anchor",
+    "sha256": "038bae6753048babbd1f0e16b0ef20e66b9d518e80703cbcb604b886b570a72b"
+  },
+  {
+    "job_id": "oat_money_weight_2__coordination_half",
+    "sha256": "f0ac09817197b3fbcc9a5877dc13c4660409a3ee28805086cd123e0db360f89d"
+  },
+  {
+    "job_id": "oat_money_weight_2__unified_5",
+    "sha256": "180321bfc61c295972d91fd2f4987a18469b5e63b643d5d3583dfee485c3dbe9"
+  },
+  {
+    "job_id": "oat_money_weight_2__unified_10",
+    "sha256": "06e4c4d652e081c67cb7916707cf58d515284d16b6f10056a118b6a8479940bc"
+  },
+  {
+    "job_id": "oat_money_weight_2__unified_15",
+    "sha256": "841133826c37fd2db5c49cab9a41728c81d058158e21b8237a477fa114fb4291"
+  },
+  {
+    "job_id": "oat_money_weight_2__unified_20",
+    "sha256": "4a89afa4eccabdd8a904f3cff863dc1784cdc3534baa47e54a2fafb9753b8d58"
+  },
+  {
+    "job_id": "oat_delay_discount_0p5__baseline",
+    "sha256": "9e79a16a57ccde4983692e696e0d6a7b6b5e14a679f9da86b62f02f1c43253ba"
+  },
+  {
+    "job_id": "oat_delay_discount_0p5__price_075",
+    "sha256": "be7aba07c19fc1c65e2bf82b78206eb1d8f3fa5b817b9e5b9fd04e5e2c67305c"
+  },
+  {
+    "job_id": "oat_delay_discount_0p5__price_125",
+    "sha256": "f851d5f3dc1c4a67cc93e106f675dc9fef08946ba0bc1fb390c3e4cc425ba49d"
+  },
+  {
+    "job_id": "oat_delay_discount_0p5__coverage_anchor",
+    "sha256": "e75c345304bde199871081163c0e0e073df44ea45cbc421a7a0c7dfad24b94e2"
+  },
+  {
+    "job_id": "oat_delay_discount_0p5__coordination_half",
+    "sha256": "95717f0ea8188da817a77b79d94e2ab0b75844ffd50981b6df57c6466eb4c48b"
+  },
+  {
+    "job_id": "oat_delay_discount_0p5__unified_5",
+    "sha256": "832ed4ec1c1b2e8223970029f26964c1f9ac8c75ada3b00c03d2ec44c29388f2"
+  },
+  {
+    "job_id": "oat_delay_discount_0p5__unified_10",
+    "sha256": "8df573dab2e22ae2f7abddb709508f4425bc5477946a90f44ff612970e49f520"
+  },
+  {
+    "job_id": "oat_delay_discount_0p5__unified_15",
+    "sha256": "65a76f4e108e4f028406c5763860e4ac75dfc07dc9053d282b42d10d75611f9b"
+  },
+  {
+    "job_id": "oat_delay_discount_0p5__unified_20",
+    "sha256": "38b4dd03bc6c90a40b2d541c3524d816de7a6d491d3006a41d1f5b4244e26ea1"
+  },
+  {
+    "job_id": "oat_delay_discount_1__baseline",
+    "sha256": "98ff5e52257b65323199ab9afd298201f854d2b80a92565a9bd7a9f81e2d2eb7"
+  },
+  {
+    "job_id": "oat_delay_discount_1__price_075",
+    "sha256": "05eb5b1ff3ad38639688f58e8335aa6c5d9fe420228889d665769ad5f098b471"
+  },
+  {
+    "job_id": "oat_delay_discount_1__price_125",
+    "sha256": "8c044ffe73b232ea0098190d23419ce4961e746162ba15ace32e5a8dc7381602"
+  },
+  {
+    "job_id": "oat_delay_discount_1__coverage_anchor",
+    "sha256": "249dba10951e389c21701d7c6f7251d3ecc673e4a949464b84191feb5074e118"
+  },
+  {
+    "job_id": "oat_delay_discount_1__coordination_half",
+    "sha256": "30f77edba21cb8f8b04b600c7043d40c3e4c73f8f58888a9a6f5e9045c4f98bf"
+  },
+  {
+    "job_id": "oat_delay_discount_1__unified_5",
+    "sha256": "d8c81599924b3aee7cd7c429589539c4375dc44e95c16d65b00a606e3f7e2deb"
+  },
+  {
+    "job_id": "oat_delay_discount_1__unified_10",
+    "sha256": "561c03a7fd3bde1847454dac7d684b65cd51e043366df0342ba5e1c82f497bad"
+  },
+  {
+    "job_id": "oat_delay_discount_1__unified_15",
+    "sha256": "d125230fce1ead9b7a25346330752ba3001a4becac7b047ba80ba0af80938789"
+  },
+  {
+    "job_id": "oat_delay_discount_1__unified_20",
+    "sha256": "65ab2b9c013405b9c97ed8dd3aca7405c8390acf7224c55ccd32f9ecc785a213"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_0__baseline",
+    "sha256": "11fdc237b4fedf05edb7a7f0d86cbc460e39bfaab76408a37f37ca184469e57a"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_0__price_075",
+    "sha256": "5706c0cf9c06331fbd197474cc5de29dfaa4c020349592e5f33459569476383e"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_0__price_125",
+    "sha256": "582c58e5782e0519077049e148e8c3db28a6dfa45107a15cff071419c8736fc5"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_0__coverage_anchor",
+    "sha256": "a3318c48051e0a10ade6e3156625a28cea1e6a6720dac45115b1141e34c7de5b"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_0__coordination_half",
+    "sha256": "e8e5d8e9b7dbcf08a024a5d10cb80ccd5d260ae3d2863f300d4d0d366777af19"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_0__unified_5",
+    "sha256": "c4ade93404681e23a3b2ee6e8be662abef2b3977c1c91d03ffec37223420b66c"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_0__unified_10",
+    "sha256": "707159d78481fd17ab0e6b41b377b176812f23cd84a65b6d634734da2dc5af3f"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_0__unified_15",
+    "sha256": "9f6e4f2e4167b270fcc52f16a86264c6a4004442da9037da0c9772b3906e8740"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_0__unified_20",
+    "sha256": "17107df0223eeec37521e6136752a27c4c098aadc7318a7965b6f7a3e1c20616"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_8__baseline",
+    "sha256": "2618417590b88cc7947a0ce932fdbc724864fdf44117710e0ee7d045b71854a2"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_8__price_075",
+    "sha256": "120f9283d328e51bcb9e17adba6bdde0c2fbc451b52a83abe7f7a98d0310d1e9"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_8__price_125",
+    "sha256": "d3e9e8f556e48c818ff14b412e13b18a78710544c62021cb1e5a2dd928dbb663"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_8__coverage_anchor",
+    "sha256": "5b94d06b17902bb1cb77bfdac9e2af00ec70e8379bf0344debae9783379670e3"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_8__coordination_half",
+    "sha256": "4c1a4c2fc3c3b44758067c19ab4588d9f95dcf0fccf87d46aa714c2438dab293"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_8__unified_5",
+    "sha256": "4ef103016ea605541f4b531588b13c0c7af4c4f48b45deac738c8e9c393c7857"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_8__unified_10",
+    "sha256": "1f27c7cee422decd95b65202bbe3a48ce119424b3659c701d875f85a1c8ea7ab"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_8__unified_15",
+    "sha256": "6703af8647ee582543c47ba568191461cad13041fec177edfb3b9664544ae1cf"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_8__unified_20",
+    "sha256": "90f0b969c6476fdaad24f44d3177cf9dfcebb6d4c37d1843d797f47deaf3534e"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_15__baseline",
+    "sha256": "2a0542e7f91d804760c304abebc1bf1ff5522f16a57517077ebdbd2ddf540f4a"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_15__price_075",
+    "sha256": "ffc077e327d61238161f712fddbe055d9d826755e455a4a3536e83b5daa6e703"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_15__price_125",
+    "sha256": "76f6932e7139c6aced6fea0014731ae6b3d3a7314df054a668a66045c8f571f2"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_15__coverage_anchor",
+    "sha256": "bd1cd39a274df97a80367bd7a3a3fe36e3e48149c4f0a6353fc48dbbe793b7ab"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_15__coordination_half",
+    "sha256": "fc29149b2e1f7ece4c99a4d3ad1c291dee00048b895f6aafad7e337be16d1412"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_15__unified_5",
+    "sha256": "2bb0ceb66192e365514dcc8cf59cac40f480dadf631a63f7d96d84cc9dc67c54"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_15__unified_10",
+    "sha256": "aa4aec269d63ce49234e5276608e59f02377e2523197e4f9754e692895453df9"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_15__unified_15",
+    "sha256": "fab84b54e3a7628fc492c1f880ca11d10cdb31bda085062124919857eb294ae8"
+  },
+  {
+    "job_id": "oat_unlicensed_aversion_15__unified_20",
+    "sha256": "46cc3738c978a03cda1e9060e104a357fe8e28958860c06125377f060a1252e4"
+  },
+  {
+    "job_id": "oat_legal_interface_cost_0__baseline",
+    "sha256": "35affd40f7188b966347b4b4d1dfdeab9223a54693f20e7aa90507a8b7fcbfba"
+  },
+  {
+    "job_id": "oat_legal_interface_cost_0__price_075",
+    "sha256": "1998d66c602a213afbb8a156e77498eb1edafd70b45873721e2eac8ac91c7a6e"
+  },
+  {
+    "job_id": "oat_legal_interface_cost_0__price_125",
+    "sha256": "f3f0e1da643c0e648bfa527a35f85bd7b34cd89997bd54438a95dd5e8b405edb"
+  },
+  {
+    "job_id": "oat_legal_interface_cost_0__coverage_anchor",
+    "sha256": "02b12bf25ababc183fca9042fb393a53ce7abacc40ab993fa62d4e6b415eb53c"
+  },
+  {
+    "job_id": "oat_legal_interface_cost_0__coordination_half",
+    "sha256": "1c8ccbdb51e35d854547283b4280a858ca5ec118ca1453b03015976798ae98a8"
+  },
+  {
+    "job_id": "oat_legal_interface_cost_0__unified_5",
+    "sha256": "c093797ea6179ec831af70535128b59eefbc43e501f9b1c6595e6f378cf887c3"
+  },
+  {
+    "job_id": "oat_legal_interface_cost_0__unified_10",
+    "sha256": "fb0e74b8fabf09080a0649e61846b4e5056a9012e0dbc2ec97a212e9109d4ec3"
+  },
+  {
+    "job_id": "oat_legal_interface_cost_0__unified_15",
+    "sha256": "9e99bed905212e38ad195824df01a0187a55dd447456eb56aaf0ace3bf4d3276"
+  },
+  {
+    "job_id": "oat_legal_interface_cost_0__unified_20",
+    "sha256": "4f38779f3f76a3745d210996cb6430d58566ad25fd0f6084533e4e79bea2114d"
+  },
+  {
+    "job_id": "oat_legal_interface_cost_3__baseline",
+    "sha256": "5062913490be8710933c073ff1102dff77711b3e4f95f02da0a48a8cddc0c2bd"
+  },
+  {
+    "job_id": "oat_legal_interface_cost_3__price_075",
+    "sha256": "5d61425eddbafad1a1efe88653bc543a431530dd167ef9a041414c58f7098812"
+  },
+  {
+    "job_id": "oat_legal_interface_cost_3__price_125",
+    "sha256": "6de35f5dc13a5f3d3dccdb41a25b8a27a5a75c9bb4e3f49dab0a9247ffbb27c7"
+  },
+  {
+    "job_id": "oat_legal_interface_cost_3__coverage_anchor",
+    "sha256": "b5b12ec8f2cc063968119a3b98e43c1974b860e10e05c078b0e9e15af7797bb8"
+  },
+  {
+    "job_id": "oat_legal_interface_cost_3__coordination_half",
+    "sha256": "a4ca16a616b9ebc27d65bf5ee48c769941cc81e944228c0b61e6bfd2a13fd7a4"
+  },
+  {
+    "job_id": "oat_legal_interface_cost_3__unified_5",
+    "sha256": "13beaa637d88f324ebd9dd196635f3e68f2301ad4d28a950ad2e231d2829405d"
+  },
+  {
+    "job_id": "oat_legal_interface_cost_3__unified_10",
+    "sha256": "3c272ec0931cf3dc296d16d1bf4ca27fa8cd9190b6dfa1a124236a127381f6b6"
+  },
+  {
+    "job_id": "oat_legal_interface_cost_3__unified_15",
+    "sha256": "97c9f769c7b4732369d2fa44da8a4f6c5f2c248acc9261f9779b52e1b6727511"
+  },
+  {
+    "job_id": "oat_legal_interface_cost_3__unified_20",
+    "sha256": "ba287db00e98d11fccf08ac8fdc072eb83c978dc266fff0cf7830f57cb5545fb"
+  },
+  {
+    "job_id": "oat_subscription_activation_cost_0__baseline",
+    "sha256": "c3233c79af7898c82a9b7f140f27d9bbdf214eab7c1f978b39a03f7d7e6b0c0f"
+  },
+  {
+    "job_id": "oat_subscription_activation_cost_0__price_075",
+    "sha256": "f2a599ab846436c552f785d98d48bcb4a7bd741ad8b5f66fc9fda2cedf276fb0"
+  },
+  {
+    "job_id": "oat_subscription_activation_cost_0__price_125",
+    "sha256": "acce405a74ad0df0cb8f93abb11f9704541d3bb8b0bc7e63ba4913a9a0b1bc26"
+  },
+  {
+    "job_id": "oat_subscription_activation_cost_0__coverage_anchor",
+    "sha256": "246c7b11eb95af7c1f7284edbbaf4556502fe30ed32e9d40f5931f3012df1e88"
+  },
+  {
+    "job_id": "oat_subscription_activation_cost_0__coordination_half",
+    "sha256": "c6e32f46e25994de234d741a7434fc7aee9c7ea789111158e3037b74b7cdd400"
+  },
+  {
+    "job_id": "oat_subscription_activation_cost_0__unified_5",
+    "sha256": "80dd9e7b77b7414857bcd95aab5473e0e21e4ba09708a1fb2a4ba5ca17c7a37e"
+  },
+  {
+    "job_id": "oat_subscription_activation_cost_0__unified_10",
+    "sha256": "7bafd2a9067ce5f1bcb1afbf5f84c3392bc84f2867358d19a0a4f6b978069f23"
+  },
+  {
+    "job_id": "oat_subscription_activation_cost_0__unified_15",
+    "sha256": "375b34ebe5a120c66b0e502dd3f6ef69be72f7cdf498f3d895aecd0c166947da"
+  },
+  {
+    "job_id": "oat_subscription_activation_cost_0__unified_20",
+    "sha256": "00c2082cf1a0e47070b1c51ff28fc74f2bf65a147f412a7ebae9d0ad630c7985"
+  },
+  {
+    "job_id": "oat_subscription_activation_cost_3__baseline",
+    "sha256": "ddcbc23cf3b4dbc56aa6eeb156674ba4da6b1c78302b3fdbc5a1d1a9e1f1e6e2"
+  },
+  {
+    "job_id": "oat_subscription_activation_cost_3__price_075",
+    "sha256": "ac73d0d7355a23019494cb0d910e46ab67cdd0d7d981caa482f090b223f122db"
+  },
+  {
+    "job_id": "oat_subscription_activation_cost_3__price_125",
+    "sha256": "5cfca195b10401eefb9f40252c2213c857ea2229ce9faabc725217c24c1bf0f4"
+  },
+  {
+    "job_id": "oat_subscription_activation_cost_3__coverage_anchor",
+    "sha256": "ee6bf9b4819f88cb63bd3e35128531821c51d8d3a2471bd5251c8e00016d57c7"
+  },
+  {
+    "job_id": "oat_subscription_activation_cost_3__coordination_half",
+    "sha256": "1839c8d123d7107520d3bf36ba772a033484e53c45dd0abd84a8fdd7a13cb4e4"
+  },
+  {
+    "job_id": "oat_subscription_activation_cost_3__unified_5",
+    "sha256": "05ea9020bdb570b2a50e22efcba67edd087c3b2c21fb240c5ba9fe6998e732bd"
+  },
+  {
+    "job_id": "oat_subscription_activation_cost_3__unified_10",
+    "sha256": "243fa457c70690bd00f65d18fb215da451c3de5b15211e217346478ab32a1be5"
+  },
+  {
+    "job_id": "oat_subscription_activation_cost_3__unified_15",
+    "sha256": "73647807174e3ac8baf246c6798132ddec11dfd7758f36240d114493208ff6d4"
+  },
+  {
+    "job_id": "oat_subscription_activation_cost_3__unified_20",
+    "sha256": "92e48c4cb8f30a423bcdab8d140c9ca22e6cb55ed8921a09140664271b1f137a"
+  },
+  {
+    "job_id": "oat_max_deferral_0__baseline",
+    "sha256": "b78e205a2fd66542efc28855401ffca2570fbe213b6d41beadc10453c4edbd9d"
+  },
+  {
+    "job_id": "oat_max_deferral_0__price_075",
+    "sha256": "ef4cbb4439f24b13c9ffee9833da18e0ffc345c844c902e20c269150d283ecf1"
+  },
+  {
+    "job_id": "oat_max_deferral_0__price_125",
+    "sha256": "ab05c80adff7ce5c5c4965338e24faa9d74c338f55ca07c6d4c07d4ead23f8fd"
+  },
+  {
+    "job_id": "oat_max_deferral_0__coverage_anchor",
+    "sha256": "a51fe380a24b4b66de04523509e4c44746b8c3c4a03b7db283cd935035454113"
+  },
+  {
+    "job_id": "oat_max_deferral_0__coordination_half",
+    "sha256": "8a4d1813dc300c6e79db98c7d06d8d438f863ecb626538ec7c54b7c694672073"
+  },
+  {
+    "job_id": "oat_max_deferral_0__unified_5",
+    "sha256": "989ddc9cc2f7b4ae948ed873fbed5e9573c744be0454eaf50ea02f8198696ad9"
+  },
+  {
+    "job_id": "oat_max_deferral_0__unified_10",
+    "sha256": "7ae3da86649ee4dbbf821ba1908ad9496d9350efe2b0ee3fb7a7711f9192a62c"
+  },
+  {
+    "job_id": "oat_max_deferral_0__unified_15",
+    "sha256": "8ceb05df507758182bbcec80360be6f885c049614f97181cfa8293277cde63e3"
+  },
+  {
+    "job_id": "oat_max_deferral_0__unified_20",
+    "sha256": "3e70eddf6c60c923a30708ba2205b3d248201b29f7a4ca82f36f75b56071d96d"
+  },
+  {
+    "job_id": "oat_max_deferral_2__baseline",
+    "sha256": "044aeb770c34f129b4fd6565ea43ddd82ee60034c9194407ab183c763275c21a"
+  },
+  {
+    "job_id": "oat_max_deferral_2__price_075",
+    "sha256": "f9c0b6a2278f6ce9dab73e93eecde58a6852f5c24d61211c516eeb804224a9f9"
+  },
+  {
+    "job_id": "oat_max_deferral_2__price_125",
+    "sha256": "e40d888b485fcc2aeb7211ed597f4e4c0d365f21bed9c5ff58915859fb18ed27"
+  },
+  {
+    "job_id": "oat_max_deferral_2__coverage_anchor",
+    "sha256": "c6a84769db3725a90ae006d650183e1a70a37ce394763b9ea9b85861ea166b86"
+  },
+  {
+    "job_id": "oat_max_deferral_2__coordination_half",
+    "sha256": "565505fc6936b3693543e772c2727125854a16df868b0881734d737a400c4615"
+  },
+  {
+    "job_id": "oat_max_deferral_2__unified_5",
+    "sha256": "4d99aaf65289a78df9396c34fe1f41f6f32f98875f036e3569cb8695fb8b1bd8"
+  },
+  {
+    "job_id": "oat_max_deferral_2__unified_10",
+    "sha256": "59405c0fdf75e5a965adc80b0bd8b7e98befd74b0b1561fa266be584fdc8a34f"
+  },
+  {
+    "job_id": "oat_max_deferral_2__unified_15",
+    "sha256": "5bc815c035acba1b071745adb52ee1fd16f16b5f0cae2a19cfc8b7c6ea6152ad"
+  },
+  {
+    "job_id": "oat_max_deferral_2__unified_20",
+    "sha256": "8e9d48514936864f55ba85d6a02a3853a7ddfc7f2422024f90f7e0d842d2ce9d"
+  },
+  {
+    "job_id": "common_cohort_horizon_1__baseline",
+    "sha256": "08765ae6747cf4666b259a980e026f42c2e84a5234cc1d34f785059f4de4be99"
+  },
+  {
+    "job_id": "common_cohort_horizon_1__price_075",
+    "sha256": "5751ffdeb48c7abca040d80378acd6402336b7304831784c34463943b3da0f9e"
+  },
+  {
+    "job_id": "common_cohort_horizon_1__price_125",
+    "sha256": "44bfdec17e34bcd48e38a948625d2acfc83089b8979a12ca6d35181a8614bd8b"
+  },
+  {
+    "job_id": "common_cohort_horizon_1__coverage_anchor",
+    "sha256": "2c27f17b5b8642a2ceaa8dc628a4453d1ad4da942b8851b8992dc29be26dad39"
+  },
+  {
+    "job_id": "common_cohort_horizon_1__coordination_half",
+    "sha256": "9647ab3b84aa08942736d7f9888272d15bee2159bdbbae82fb4376cf3d9df4cd"
+  },
+  {
+    "job_id": "common_cohort_horizon_1__unified_5",
+    "sha256": "4be7ab4188b3767c6dba8edd4323fdcefbc905de02e22b2bd91e81772346deeb"
+  },
+  {
+    "job_id": "common_cohort_horizon_1__unified_10",
+    "sha256": "4d48f2a79c1a13884c856c3af74425dc0c9031408cb27b7a97f48fb83c4070c7"
+  },
+  {
+    "job_id": "common_cohort_horizon_1__unified_15",
+    "sha256": "35377653ac6cf48e71bd23be87eee7a188e9a1bad780e9719da5edf027597688"
+  },
+  {
+    "job_id": "common_cohort_horizon_1__unified_20",
+    "sha256": "886acb5ace0eee5ddb94f62624f88d19fcd69484712565900fea9f977cbf4978"
+  },
+  {
+    "job_id": "common_cohort_horizon_3__baseline",
+    "sha256": "25584f85a559fc5abad0b44df06f58f2c9c857577e7ebfbcd7f1984fd1866cac"
+  },
+  {
+    "job_id": "common_cohort_horizon_3__price_075",
+    "sha256": "d5d736914fc500e2c0c7c49389d048db87e54a611ec2d9600a23b987847a51ce"
+  },
+  {
+    "job_id": "common_cohort_horizon_3__price_125",
+    "sha256": "304d42f07954f19628ea7379a889f999abd1468d7f3d9411fa5b1be6f9cf9416"
+  },
+  {
+    "job_id": "common_cohort_horizon_3__coverage_anchor",
+    "sha256": "f156ddf60f202e76de115c3cbb81ccf1ea24f6f2cb1536b302b39ffea7ce5aa9"
+  },
+  {
+    "job_id": "common_cohort_horizon_3__coordination_half",
+    "sha256": "099e8c9aefe6495e2b861e7af02f384cacb7ef20a0dd37696860d44afecd190c"
+  },
+  {
+    "job_id": "common_cohort_horizon_3__unified_5",
+    "sha256": "e1b52181efaf59e593f904b45a1b60979e7693949e872ea3e19e180df837c74d"
+  },
+  {
+    "job_id": "common_cohort_horizon_3__unified_10",
+    "sha256": "8913c51f8565c4e0b732f0082e130163dc9bf48cbb6e003450d0e3669419075c"
+  },
+  {
+    "job_id": "common_cohort_horizon_3__unified_15",
+    "sha256": "34e1682858eb966d6f772c04fc4ebd50ded89336917ec098e61747740a746633"
+  },
+  {
+    "job_id": "common_cohort_horizon_3__unified_20",
+    "sha256": "31e04d8ed4d6681957828f3e98b04f749fe266dc7e7e43f314c83112c3110a42"
+  },
+  {
+    "job_id": "common_cohort_horizon_6__baseline",
+    "sha256": "13a41024d17346a493f3fd69f99c4fee3df829588bce3f5711816e7802edc7b6"
+  },
+  {
+    "job_id": "common_cohort_horizon_6__price_075",
+    "sha256": "2b0c1a9311b94169352731302ab4abc23458575923a8c9c4a1f5db5244ce0807"
+  },
+  {
+    "job_id": "common_cohort_horizon_6__price_125",
+    "sha256": "cf8785d03a36ef005074a4d808cacd76c47356c4c12ae11a61b3da006c356eec"
+  },
+  {
+    "job_id": "common_cohort_horizon_6__coverage_anchor",
+    "sha256": "0a693c3e667e10fd335781c6c2ee1c006304c76c0d5ba5637eef00aec318aa17"
+  },
+  {
+    "job_id": "common_cohort_horizon_6__coordination_half",
+    "sha256": "5a8084f66a64f7cf6e03111592be72a303f7176b8c7602c6e759427da86fde60"
+  },
+  {
+    "job_id": "common_cohort_horizon_6__unified_5",
+    "sha256": "37b033cb46389733ccccd6d1a501f6f0bc4addf95fc6cacb1eb727c6fef1a39e"
+  },
+  {
+    "job_id": "common_cohort_horizon_6__unified_10",
+    "sha256": "958e77ee456b2e4fa7e7e983652ccd86e98563c53d053f244a9f2a9aa16d2c76"
+  },
+  {
+    "job_id": "common_cohort_horizon_6__unified_15",
+    "sha256": "3003a2812ff27001c7df9b3e152f1d6c272f1aeae06a5738d3974a4f113088cf"
+  },
+  {
+    "job_id": "common_cohort_horizon_6__unified_20",
+    "sha256": "a6c146f067620fdeccf3c5b2292cf25a375737d6f20ae712320483ec7fc8b992"
+  }
+]

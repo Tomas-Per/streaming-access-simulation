@@ -1,0 +1,52 @@
+[
+  {
+    "id": "smoke_all_six_one_cycle__baseline",
+    "configuration_id": "smoke_all_six_one_cycle",
+    "scenario_id": "baseline"
+  },
+  {
+    "id": "smoke_all_six_one_cycle__price_075",
+    "configuration_id": "smoke_all_six_one_cycle",
+    "scenario_id": "price_075"
+  },
+  {
+    "id": "smoke_all_six_one_cycle__price_125",
+    "configuration_id": "smoke_all_six_one_cycle",
+    "scenario_id": "price_125"
+  },
+  {
+    "id": "smoke_all_six_one_cycle__coverage_anchor",
+    "configuration_id": "smoke_all_six_one_cycle",
+    "scenario_id": "coverage_anchor"
+  },
+  {
+    "id": "smoke_all_six_one_cycle__coordination_half",
+    "configuration_id": "smoke_all_six_one_cycle",
+    "scenario_id": "coordination_half"
+  },
+  {
+    "id": "smoke_all_six_one_cycle__unified_5",
+    "configuration_id": "smoke_all_six_one_cycle",
+    "scenario_id": "unified_5"
+  },
+  {
+    "id": "smoke_all_six_one_cycle__unified_10",
+    "configuration_id": "smoke_all_six_one_cycle",
+    "scenario_id": "unified_10"
+  },
+  {
+    "id": "smoke_all_six_one_cycle__unified_15",
+    "configuration_id": "smoke_all_six_one_cycle",
+    "scenario_id": "unified_15"
+  },
+  {
+    "id": "smoke_all_six_one_cycle__unified_20",
+    "configuration_id": "smoke_all_six_one_cycle",
+    "scenario_id": "unified_20"
+  },
+  {
+    "id": "smoke_three_cycle_two_requests__baseline",
+    "configuration_id": "smoke_three_cycle_two_requests",
+    "scenario_id": "baseline"
+  }
+]

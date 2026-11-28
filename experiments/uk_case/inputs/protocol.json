@@ -1,0 +1,2344 @@
+{
+  "version": "uk-case-protocol-1",
+  "status": "fixed_case_design",
+  "primary_unit": "request within synthetic household; paired same-configuration scenario contrasts",
+  "base_profiles": [
+    {
+      "id": "legal_only",
+      "horizon_cycles": 3,
+      "future_market": "frozen_snapshot_assumption",
+      "budgets_gbp": [
+        "20.00",
+        "20.00",
+        "20.00"
+      ],
+      "requests": [
+        {
+          "id": "r1",
+          "title_id": "film_dune_part_two_2024",
+          "arrival_cycle": 1,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r2",
+          "title_id": "film_oppenheimer_2023",
+          "arrival_cycle": 1,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r3",
+          "title_id": "film_parasite_2019",
+          "arrival_cycle": 2,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r4",
+          "title_id": "film_banshees_2022",
+          "arrival_cycle": 2,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r5",
+          "title_id": "tv_severance_2022_s1",
+          "arrival_cycle": 3,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r6",
+          "title_id": "tv_the_bear_2022_s1",
+          "arrival_cycle": 3,
+          "value": "10",
+          "max_deferral": 1
+        }
+      ],
+      "money_weight": "1",
+      "delay_discount": "0.8",
+      "unlicensed_aversion": "5",
+      "unlicensed_effort": "1",
+      "legal_interface_cost": "1",
+      "subscription_activation_cost": "1",
+      "legal_only": true,
+      "unlicensed_requests": [],
+      "allow_ads": true,
+      "allow_annual_purchase": false,
+      "prefer_unlicensed_on_tie": false,
+      "initial_prepaid": [],
+      "contract_assumptions": {},
+      "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+    },
+    {
+      "id": "unrestricted_reference",
+      "horizon_cycles": 3,
+      "future_market": "frozen_snapshot_assumption",
+      "budgets_gbp": [
+        "20.00",
+        "20.00",
+        "20.00"
+      ],
+      "requests": [
+        {
+          "id": "r1",
+          "title_id": "film_dune_part_two_2024",
+          "arrival_cycle": 1,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r2",
+          "title_id": "film_oppenheimer_2023",
+          "arrival_cycle": 1,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r3",
+          "title_id": "film_parasite_2019",
+          "arrival_cycle": 2,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r4",
+          "title_id": "film_banshees_2022",
+          "arrival_cycle": 2,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r5",
+          "title_id": "tv_severance_2022_s1",
+          "arrival_cycle": 3,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r6",
+          "title_id": "tv_the_bear_2022_s1",
+          "arrival_cycle": 3,
+          "value": "10",
+          "max_deferral": 1
+        }
+      ],
+      "money_weight": "1",
+      "delay_discount": "0.8",
+      "unlicensed_aversion": "5",
+      "unlicensed_effort": "1",
+      "legal_interface_cost": "1",
+      "subscription_activation_cost": "1",
+      "legal_only": false,
+      "unlicensed_requests": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6"
+      ],
+      "allow_ads": true,
+      "allow_annual_purchase": false,
+      "prefer_unlicensed_on_tie": false,
+      "initial_prepaid": [],
+      "contract_assumptions": {},
+      "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+    },
+    {
+      "id": "ad_intolerant",
+      "horizon_cycles": 3,
+      "future_market": "frozen_snapshot_assumption",
+      "budgets_gbp": [
+        "20.00",
+        "20.00",
+        "20.00"
+      ],
+      "requests": [
+        {
+          "id": "r1",
+          "title_id": "film_dune_part_two_2024",
+          "arrival_cycle": 1,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r2",
+          "title_id": "film_oppenheimer_2023",
+          "arrival_cycle": 1,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r3",
+          "title_id": "film_parasite_2019",
+          "arrival_cycle": 2,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r4",
+          "title_id": "film_banshees_2022",
+          "arrival_cycle": 2,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r5",
+          "title_id": "tv_severance_2022_s1",
+          "arrival_cycle": 3,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r6",
+          "title_id": "tv_the_bear_2022_s1",
+          "arrival_cycle": 3,
+          "value": "10",
+          "max_deferral": 1
+        }
+      ],
+      "money_weight": "1",
+      "delay_discount": "0.8",
+      "unlicensed_aversion": "5",
+      "unlicensed_effort": "1",
+      "legal_interface_cost": "1",
+      "subscription_activation_cost": "1",
+      "legal_only": false,
+      "unlicensed_requests": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6"
+      ],
+      "allow_ads": false,
+      "allow_annual_purchase": false,
+      "prefer_unlicensed_on_tie": false,
+      "initial_prepaid": [],
+      "contract_assumptions": {},
+      "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "baseline",
+      "kind": "baseline"
+    },
+    {
+      "id": "price_075",
+      "kind": "price_only",
+      "multiplier": "0.75"
+    },
+    {
+      "id": "price_125",
+      "kind": "price_only",
+      "multiplier": "1.25"
+    },
+    {
+      "id": "coverage_anchor",
+      "kind": "coverage_only",
+      "anchor_plan": "O02",
+      "licence_assumption": "A_COVERAGE_LICENSE"
+    },
+    {
+      "id": "coordination_half",
+      "kind": "coordination_only",
+      "interface_multiplier": "0.5",
+      "activation_multiplier": "0.5"
+    },
+    {
+      "id": "unified_5",
+      "kind": "unified",
+      "price_gbp": "5.00",
+      "ads": false,
+      "catalogue_rule": "union_of_legal_titles",
+      "licence_assumption": "A_UNIFIED_LICENSE"
+    },
+    {
+      "id": "unified_10",
+      "kind": "unified",
+      "price_gbp": "10.00",
+      "ads": false,
+      "catalogue_rule": "union_of_legal_titles",
+      "licence_assumption": "A_UNIFIED_LICENSE"
+    },
+    {
+      "id": "unified_15",
+      "kind": "unified",
+      "price_gbp": "15.00",
+      "ads": false,
+      "catalogue_rule": "union_of_legal_titles",
+      "licence_assumption": "A_UNIFIED_LICENSE"
+    },
+    {
+      "id": "unified_20",
+      "kind": "unified",
+      "price_gbp": "20.00",
+      "ads": false,
+      "catalogue_rule": "union_of_legal_titles",
+      "licence_assumption": "A_UNIFIED_LICENSE"
+    }
+  ],
+  "configurations": [
+    {
+      "id": "legal_only_main",
+      "household": {
+        "id": "legal_only",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00",
+          "20.00",
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": true,
+        "unlicensed_requests": [],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "main_staggered"
+    },
+    {
+      "id": "unrestricted_reference_main",
+      "household": {
+        "id": "unrestricted_reference",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00",
+          "20.00",
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "main_staggered"
+    },
+    {
+      "id": "ad_intolerant_main",
+      "household": {
+        "id": "ad_intolerant",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00",
+          "20.00",
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": false,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "main_staggered"
+    },
+    {
+      "id": "oat_budget_gbp_10p00",
+      "household": {
+        "id": "oat_budget_gbp_10p00",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "10.00",
+          "10.00",
+          "10.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "one_factor_at_a_time"
+    },
+    {
+      "id": "oat_budget_gbp_30p00",
+      "household": {
+        "id": "oat_budget_gbp_30p00",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "30.00",
+          "30.00",
+          "30.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "one_factor_at_a_time"
+    },
+    {
+      "id": "oat_budget_gbp_50p00",
+      "household": {
+        "id": "oat_budget_gbp_50p00",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "50.00",
+          "50.00",
+          "50.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "one_factor_at_a_time"
+    },
+    {
+      "id": "oat_request_value_5",
+      "household": {
+        "id": "oat_request_value_5",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00",
+          "20.00",
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "5",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "5",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 2,
+            "value": "5",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 2,
+            "value": "5",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 3,
+            "value": "5",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "5",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "one_factor_at_a_time"
+    },
+    {
+      "id": "oat_request_value_20",
+      "household": {
+        "id": "oat_request_value_20",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00",
+          "20.00",
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "20",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "20",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 2,
+            "value": "20",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 2,
+            "value": "20",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 3,
+            "value": "20",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "20",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "one_factor_at_a_time"
+    },
+    {
+      "id": "oat_money_weight_0p5",
+      "household": {
+        "id": "oat_money_weight_0p5",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00",
+          "20.00",
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "0.5",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "one_factor_at_a_time"
+    },
+    {
+      "id": "oat_money_weight_2",
+      "household": {
+        "id": "oat_money_weight_2",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00",
+          "20.00",
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "2",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "one_factor_at_a_time"
+    },
+    {
+      "id": "oat_delay_discount_0p5",
+      "household": {
+        "id": "oat_delay_discount_0p5",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00",
+          "20.00",
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.5",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "one_factor_at_a_time"
+    },
+    {
+      "id": "oat_delay_discount_1",
+      "household": {
+        "id": "oat_delay_discount_1",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00",
+          "20.00",
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "1",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "one_factor_at_a_time"
+    },
+    {
+      "id": "oat_unlicensed_aversion_0",
+      "household": {
+        "id": "oat_unlicensed_aversion_0",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00",
+          "20.00",
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "0",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "one_factor_at_a_time"
+    },
+    {
+      "id": "oat_unlicensed_aversion_8",
+      "household": {
+        "id": "oat_unlicensed_aversion_8",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00",
+          "20.00",
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "8",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "one_factor_at_a_time"
+    },
+    {
+      "id": "oat_unlicensed_aversion_15",
+      "household": {
+        "id": "oat_unlicensed_aversion_15",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00",
+          "20.00",
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "15",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "one_factor_at_a_time"
+    },
+    {
+      "id": "oat_legal_interface_cost_0",
+      "household": {
+        "id": "oat_legal_interface_cost_0",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00",
+          "20.00",
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "0",
+        "subscription_activation_cost": "1",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "one_factor_at_a_time"
+    },
+    {
+      "id": "oat_legal_interface_cost_3",
+      "household": {
+        "id": "oat_legal_interface_cost_3",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00",
+          "20.00",
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "3",
+        "subscription_activation_cost": "1",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "one_factor_at_a_time"
+    },
+    {
+      "id": "oat_subscription_activation_cost_0",
+      "household": {
+        "id": "oat_subscription_activation_cost_0",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00",
+          "20.00",
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "0",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "one_factor_at_a_time"
+    },
+    {
+      "id": "oat_subscription_activation_cost_3",
+      "household": {
+        "id": "oat_subscription_activation_cost_3",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00",
+          "20.00",
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "3",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "one_factor_at_a_time"
+    },
+    {
+      "id": "oat_max_deferral_0",
+      "household": {
+        "id": "oat_max_deferral_0",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00",
+          "20.00",
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 0
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 0
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 0
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 0
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 0
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 0
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "one_factor_at_a_time"
+    },
+    {
+      "id": "oat_max_deferral_2",
+      "household": {
+        "id": "oat_max_deferral_2",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00",
+          "20.00",
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 2
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 2
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 2
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 2,
+            "value": "10",
+            "max_deferral": 2
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 2
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "10",
+            "max_deferral": 2
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "one_factor_at_a_time"
+    },
+    {
+      "id": "common_cohort_horizon_1",
+      "household": {
+        "id": "common_cohort_horizon_1",
+        "horizon_cycles": 1,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "common_first_cycle_cohort_horizon"
+    },
+    {
+      "id": "common_cohort_horizon_3",
+      "household": {
+        "id": "common_cohort_horizon_3",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00",
+          "20.00",
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "common_first_cycle_cohort_horizon"
+    },
+    {
+      "id": "common_cohort_horizon_6",
+      "household": {
+        "id": "common_cohort_horizon_6",
+        "horizon_cycles": 6,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00",
+          "20.00",
+          "20.00",
+          "20.00",
+          "20.00",
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 1
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": false,
+        "unlicensed_requests": [
+          "r1",
+          "r2",
+          "r3",
+          "r4",
+          "r5",
+          "r6"
+        ],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "common_first_cycle_cohort_horizon"
+    }
+  ],
+  "one_factor_at_a_time_grid": {
+    "budget_gbp": [
+      "10.00",
+      "30.00",
+      "50.00"
+    ],
+    "request_value": [
+      "5",
+      "20"
+    ],
+    "money_weight": [
+      "0.5",
+      "2"
+    ],
+    "delay_discount": [
+      "0.5",
+      "1"
+    ],
+    "unlicensed_aversion": [
+      "0",
+      "8",
+      "15"
+    ],
+    "legal_interface_cost": [
+      "0",
+      "3"
+    ],
+    "subscription_activation_cost": [
+      "0",
+      "3"
+    ],
+    "max_deferral": [
+      0,
+      2
+    ]
+  },
+  "integration_configurations": [
+    {
+      "id": "smoke_all_six_one_cycle",
+      "household": {
+        "id": "smoke_all_six_one_cycle",
+        "horizon_cycles": 1,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "50.00"
+        ],
+        "requests": [
+          {
+            "id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 0
+          },
+          {
+            "id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 0
+          },
+          {
+            "id": "r3",
+            "title_id": "film_parasite_2019",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 0
+          },
+          {
+            "id": "r4",
+            "title_id": "film_banshees_2022",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 0
+          },
+          {
+            "id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 0
+          },
+          {
+            "id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 1,
+            "value": "10",
+            "max_deferral": 0
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": true,
+        "unlicensed_requests": [],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "engineering_smoke_not_main_experiment"
+    },
+    {
+      "id": "smoke_three_cycle_two_requests",
+      "household": {
+        "id": "smoke_three_cycle_two_requests",
+        "horizon_cycles": 3,
+        "future_market": "frozen_snapshot_assumption",
+        "budgets_gbp": [
+          "20.00",
+          "20.00",
+          "20.00"
+        ],
+        "requests": [
+          {
+            "id": "dune",
+            "title_id": "film_dune_part_two_2024",
+            "arrival_cycle": 1,
+            "value": "20",
+            "max_deferral": 0
+          },
+          {
+            "id": "bear",
+            "title_id": "tv_the_bear_2022_s1",
+            "arrival_cycle": 3,
+            "value": "20",
+            "max_deferral": 0
+          }
+        ],
+        "money_weight": "1",
+        "delay_discount": "0.8",
+        "unlicensed_aversion": "5",
+        "unlicensed_effort": "1",
+        "legal_interface_cost": "1",
+        "subscription_activation_cost": "1",
+        "legal_only": true,
+        "unlicensed_requests": [],
+        "allow_ads": true,
+        "allow_annual_purchase": false,
+        "prefer_unlicensed_on_tie": false,
+        "initial_prepaid": [],
+        "contract_assumptions": {},
+        "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+      },
+      "comparison_group": "engineering_smoke_not_main_experiment"
+    }
+  ],
+  "parameter_basis": "Defined synthetic household parameters; no empirically estimated population distribution.",
+  "interventions": {
+    "price": "All admitted paid subscriptions and transactions, ROUND_HALF_UP to pence; free remains zero.",
+    "coverage": "The selected existing plan gains the legal-title union. Rights expansion is hypothetical, with its price and provider/interface structure unchanged.",
+    "coordination": "Environmental effort multipliers applied to effective coefficients; original household weights retained alongside effective values.",
+    "unified": "An additional ad-free renewable offer covering the legal-title union, including transaction routes under an explicit hypothetical licence. Existing alternatives remain available.",
+    "unified_price_grid_basis": "A defined GBP 5/10/15/20 scenario grid, not a profitability or licensing-fee estimate."
+  },
+  "initial_conditions": "No prepaid holdings; all base households are new subscriptions, not incumbent price-rise cases.",
+  "ads_rule": "On-demand conventional adverts excluded for allow_ads=false; promotional exceptions tolerated explicitly.",
+  "conclusions_limit": "Six-request bounded conditional case; no UK piracy prevalence, causal population effect, human validation or representative sample claim.",
+  "planned_jobs_count": 216,
+  "integration_jobs_count": 10,
+  "execution_rule": "The default runner executes the bounded integration suite. The complete planned suite is opt-in and can require substantially more time and memory. Saved-result replay does not perform optimisation.",
+  "dataset_id": "uk_film_tv"
+}

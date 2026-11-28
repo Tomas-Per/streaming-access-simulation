@@ -1,0 +1,1352 @@
+{
+  "job": {
+    "id": "oat_budget_gbp_10p00__coverage_anchor",
+    "configuration_id": "oat_budget_gbp_10p00",
+    "scenario_id": "coverage_anchor"
+  },
+  "purpose": "bounded_conditional_case_study_not_population_inference",
+  "case_metadata": {
+    "adapter_version": "uk-case-adapter-1",
+    "dataset_id": "uk_film_tv",
+    "scenario": {
+      "id": "coverage_anchor",
+      "kind": "coverage_only",
+      "anchor_plan": "O02",
+      "licence_assumption": "A_COVERAGE_LICENSE"
+    },
+    "scope": "One accepted UK market dataset containing six film or television-season requests and twelve legal-access offers.",
+    "temporal_status": "Dated observations, with prices and catalogue availability held fixed within each scenario.",
+    "base_household": {
+      "id": "oat_budget_gbp_10p00",
+      "horizon_cycles": 3,
+      "future_market": "frozen_snapshot_assumption",
+      "budgets_gbp": [
+        "10.00",
+        "10.00",
+        "10.00"
+      ],
+      "requests": [
+        {
+          "id": "r1",
+          "title_id": "film_dune_part_two_2024",
+          "arrival_cycle": 1,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r2",
+          "title_id": "film_oppenheimer_2023",
+          "arrival_cycle": 1,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r3",
+          "title_id": "film_parasite_2019",
+          "arrival_cycle": 2,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r4",
+          "title_id": "film_banshees_2022",
+          "arrival_cycle": 2,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r5",
+          "title_id": "tv_severance_2022_s1",
+          "arrival_cycle": 3,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r6",
+          "title_id": "tv_the_bear_2022_s1",
+          "arrival_cycle": 3,
+          "value": "10",
+          "max_deferral": 1
+        }
+      ],
+      "money_weight": "1",
+      "delay_discount": "0.8",
+      "unlicensed_aversion": "5",
+      "unlicensed_effort": "1",
+      "legal_interface_cost": "1",
+      "subscription_activation_cost": "1",
+      "legal_only": false,
+      "unlicensed_requests": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6"
+      ],
+      "allow_ads": true,
+      "allow_annual_purchase": false,
+      "prefer_unlicensed_on_tie": false,
+      "initial_prepaid": [],
+      "contract_assumptions": {},
+      "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+    },
+    "effective_household": {
+      "id": "oat_budget_gbp_10p00",
+      "horizon_cycles": 3,
+      "future_market": "frozen_snapshot_assumption",
+      "budgets_gbp": [
+        "10.00",
+        "10.00",
+        "10.00"
+      ],
+      "requests": [
+        {
+          "id": "r1",
+          "title_id": "film_dune_part_two_2024",
+          "arrival_cycle": 1,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r2",
+          "title_id": "film_oppenheimer_2023",
+          "arrival_cycle": 1,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r3",
+          "title_id": "film_parasite_2019",
+          "arrival_cycle": 2,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r4",
+          "title_id": "film_banshees_2022",
+          "arrival_cycle": 2,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r5",
+          "title_id": "tv_severance_2022_s1",
+          "arrival_cycle": 3,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r6",
+          "title_id": "tv_the_bear_2022_s1",
+          "arrival_cycle": 3,
+          "value": "10",
+          "max_deferral": 1
+        }
+      ],
+      "money_weight": "1",
+      "delay_discount": "0.8",
+      "unlicensed_aversion": "5",
+      "unlicensed_effort": "1",
+      "legal_interface_cost": "1",
+      "subscription_activation_cost": "1",
+      "legal_only": false,
+      "unlicensed_requests": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6"
+      ],
+      "allow_ads": true,
+      "allow_annual_purchase": false,
+      "prefer_unlicensed_on_tie": false,
+      "initial_prepaid": [],
+      "contract_assumptions": {
+        "O02": {
+          "id": "A_MONTH_APPLE",
+          "statement": "One stylised renewable cycle for direct Apple TV; exact paid expiry and rejoining rules not fully established. Existing prices are not future guarantees."
+        },
+        "O03": {
+          "id": "A_MONTH_BFI",
+          "statement": "Use documented BFI ordinary monthly cancellation/renewal; align actual billing dates to stylised cycles. Source terms are dated September 2017."
+        },
+        "O01": {
+          "id": "A_MONTH_DISNEY",
+          "statement": "Assume the specific Disney+ Standard monthly offer has no longer minimum term. Exclude promotions; exact selected offer commitment remains unconfirmed."
+        },
+        "O05": {
+          "id": "A_MONTH_NOW",
+          "statement": "Use documented Fully Flexible monthly NOW terms, aligned to stylised cycle boundaries; exclude the six-month saver."
+        },
+        "O06": {
+          "id": "A_MONTH_NOW",
+          "statement": "Use documented Fully Flexible monthly NOW terms, aligned to stylised cycle boundaries; exclude the six-month saver."
+        }
+      },
+      "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated.",
+      "max_states": 100000,
+      "max_transitions": 2000000
+    },
+    "original_household_effort_weights": {
+      "legal_interface_cost": "1",
+      "subscription_activation_cost": "1"
+    },
+    "transformations": [
+      {
+        "type": "coverage_only",
+        "anchor_plan": "O02",
+        "hypothetical_licensed_titles": [
+          "film_banshees_2022",
+          "film_dune_part_two_2024",
+          "film_oppenheimer_2023",
+          "film_parasite_2019",
+          "tv_severance_2022_s1",
+          "tv_the_bear_2022_s1"
+        ]
+      }
+    ],
+    "legal_titles_before_intervention": [
+      "film_banshees_2022",
+      "film_dune_part_two_2024",
+      "film_oppenheimer_2023",
+      "film_parasite_2019",
+      "tv_severance_2022_s1",
+      "tv_the_bear_2022_s1"
+    ],
+    "unknown_or_unclassified_titles": [],
+    "hypothetical_source_registry": {
+      "DESIGN_PROTOCOL": {
+        "source_kind": "hypothetical_scenario",
+        "path": "experiments/uk_case/inputs/protocol.json",
+        "sha256": "6dee61f4306091f3056ebe84ecd4a7c4c2624672f371e819357cb594a615bac7"
+      }
+    },
+    "assumption_registry": {
+      "A_FIXED_MARKET": "Dated UK offers are held fixed over the model horizon. Observation dates are retained with sources. Future prices and catalogue rights are model conditions.",
+      "A_NOW_COMPOSITE": "Represent Cinema plus Boost as a single provider tier with the summed recurring price. No separate add-on expiry, carryover, upgrades or sharing across other memberships is modelled.",
+      "A_MONTH_APPLE": "One stylised renewable cycle for direct Apple TV; exact paid expiry and rejoining rules not fully established. Existing prices are not future guarantees.",
+      "A_MONTH_BFI": "Use documented BFI ordinary monthly cancellation/renewal; align actual billing dates to stylised cycles. Source terms are dated September 2017.",
+      "A_MONTH_DISNEY": "Assume the specific Disney+ Standard monthly offer has no longer minimum term. Exclude promotions; exact selected offer commitment remains unconfirmed.",
+      "A_MONTH_NOW": "Use documented Fully Flexible monthly NOW terms, aligned to stylised cycle boundaries; exclude the six-month saver.",
+      "A_PROMO_TOLERANCE": "allow_ads=false excludes conventional on-demand ad breaks, but tolerates provider promotional trailers and documented limited promotional exceptions.",
+      "A_UNIFIED_LICENSE": "A hypothetical licence allows one additional subscription to cover the legal-title union in the dataset. This is a scenario condition, not an observed rights agreement.",
+      "A_COVERAGE_LICENSE": "Hypothetically expand the selected Apple TV monthly plan to the legal-title union, preserving its price and provider/interface structure.",
+      "A_UNIFIED_SERVICE": "An additional ad-free on-demand subscription with one-cycle renewable terms and a defined tariff. It has no separate coordination discount beyond the number of providers used."
+    },
+    "source_registry": {
+      "S001": {
+        "url": "https://tv.apple.com/gb/show/severance/umc.cmc.1srk2goyh2q2zdxcx605w8vtx",
+        "retrieved_at_utc": "2026-10-19T08:59:34.753117+00:00",
+        "description": "UK offer, title availability or service-terms source."
+      },
+      "S002": {
+        "url": "https://www.apple.com/uk/apple-tv/",
+        "retrieved_at_utc": "2026-10-19T09:02:52.812293+00:00",
+        "description": "UK offer, title availability or service-terms source."
+      },
+      "S003": {
+        "url": "https://player.bfi.org.uk/subscription",
+        "retrieved_at_utc": "2026-10-19T09:06:18.660139+00:00",
+        "description": "UK offer, title availability or service-terms source."
+      },
+      "S004": {
+        "url": "https://player.bfi.org.uk/subscription/film/watch-parasite-2019-online",
+        "retrieved_at_utc": "2026-10-19T09:07:40.472930+00:00",
+        "description": "UK offer, title availability or service-terms source."
+      },
+      "S005": {
+        "url": "https://help.disneyplus.com/en-GB/article/disneyplus-cancel",
+        "retrieved_at_utc": "2026-10-21T14:59:43.390620+00:00",
+        "description": "UK offer, title availability or service-terms source."
+      },
+      "S006": {
+        "url": "https://help.disneyplus.com/en-GB/article/disneyplus-price",
+        "retrieved_at_utc": "2026-10-21T14:59:54.733026+00:00",
+        "description": "UK offer, title availability or service-terms source."
+      },
+      "S007": {
+        "url": "https://www.apple.com/uk/apple-tv/",
+        "retrieved_at_utc": "2026-10-21T15:03:13.776523+00:00",
+        "description": "UK offer, title availability or service-terms source."
+      },
+      "S008": {
+        "url": "https://www.digitalspy.com/movies/a69958085/parasite-streaming-free-itvx/",
+        "retrieved_at_utc": "2026-10-21T15:03:14.394950+00:00",
+        "description": "UK offer, title availability or service-terms source."
+      },
+      "S009": {
+        "url": "https://www.facebook.com/itv/videos/stream-now-on-itvx/1004604955450193/",
+        "retrieved_at_utc": "2026-10-21T15:04:10.396785+00:00",
+        "description": "UK offer, title availability or service-terms source."
+      },
+      "S010": {
+        "url": "https://www.nowtv.com/gb/help/article/cinema-membership",
+        "retrieved_at_utc": "2026-10-22T04:59:58.272187+00:00",
+        "description": "UK offer, title availability or service-terms source."
+      },
+      "S011": {
+        "url": "https://www.nowtv.com/gb/help/article/what-are-boost-and-ultra-boost",
+        "retrieved_at_utc": "2026-10-22T05:00:41.054489+00:00",
+        "description": "UK offer, title availability or service-terms source."
+      },
+      "S012": {
+        "url": "https://www.nowtv.com/terms/cinema",
+        "retrieved_at_utc": "2026-10-22T05:00:41.158533+00:00",
+        "description": "UK offer, title availability or service-terms source."
+      },
+      "S013": {
+        "url": "https://www.amazon.co.uk/Oppenheimer-Christopher-Nolan/dp/B0CKRXQ34Z",
+        "retrieved_at_utc": "2026-10-19T09:19:58.358539+00:00",
+        "description": "UK offer, title availability or service-terms source."
+      },
+      "S014": {
+        "url": "https://www.amazon.co.uk/Dune-Part-Two-Denis-Villeneuve/dp/B0CWPLRMSV",
+        "retrieved_at_utc": "2026-10-19T09:22:58.221174+00:00",
+        "description": "UK offer, title availability or service-terms source."
+      },
+      "S015": {
+        "url": "https://www.amazon.co.uk/Banshees-Inisherin-Colin-Farrell/dp/B0B8MYNJVG",
+        "retrieved_at_utc": "2026-10-19T09:22:58.222415+00:00",
+        "description": "UK offer, title availability or service-terms source."
+      },
+      "S016": {
+        "url": "https://www.amazon.co.uk/gp/help/customer/display.html?nodeId=GESDB6EUB6DPYST4",
+        "retrieved_at_utc": "2026-10-19T09:22:58.222898+00:00",
+        "description": "UK offer, title availability or service-terms source."
+      },
+      "S017": {
+        "url": "https://www.amazon.co.uk/gp/help/customer/display.html?nodeId=TLKV1OADtdHSPuczvv",
+        "retrieved_at_utc": "2026-10-19T09:26:08.762261+00:00",
+        "description": "UK offer, title availability or service-terms source."
+      },
+      "S018": {
+        "observation_date": null,
+        "description": "All seasons available; includes the requested season 1"
+      },
+      "S019": {
+        "observation_date": null,
+        "description": "Available with subscription"
+      },
+      "S020": {
+        "observation_date": null,
+        "description": "Available under both free and Premium tiers"
+      },
+      "S021": {
+        "observation_date": null,
+        "description": "Ownership is not used as proof of territorial or tier rights."
+      }
+    },
+    "base_offer_table": {
+      "O07": {
+        "id": "O07",
+        "provider": "Amazon Video UK",
+        "mode": "rent",
+        "price_gbp": "3.49",
+        "covers": [
+          "film_dune_part_two_2024"
+        ],
+        "cycles": 0,
+        "ads": false,
+        "contract_id": null,
+        "price_observation_window": "2026-10-19",
+        "sources": [
+          "S014",
+          "S016",
+          "S017"
+        ],
+        "assumptions": []
+      },
+      "O08": {
+        "id": "O08",
+        "provider": "Amazon Video UK",
+        "mode": "buy",
+        "price_gbp": "9.99",
+        "covers": [
+          "film_dune_part_two_2024"
+        ],
+        "cycles": 0,
+        "ads": false,
+        "contract_id": null,
+        "price_observation_window": "2026-10-19",
+        "sources": [
+          "S014",
+          "S016",
+          "S017"
+        ],
+        "assumptions": []
+      },
+      "O09": {
+        "id": "O09",
+        "provider": "Amazon Video UK",
+        "mode": "rent",
+        "price_gbp": "3.49",
+        "covers": [
+          "film_oppenheimer_2023"
+        ],
+        "cycles": 0,
+        "ads": false,
+        "contract_id": null,
+        "price_observation_window": "2026-10-19",
+        "sources": [
+          "S013",
+          "S016",
+          "S017"
+        ],
+        "assumptions": []
+      },
+      "O10": {
+        "id": "O10",
+        "provider": "Amazon Video UK",
+        "mode": "buy",
+        "price_gbp": "7.99",
+        "covers": [
+          "film_oppenheimer_2023"
+        ],
+        "cycles": 0,
+        "ads": false,
+        "contract_id": null,
+        "price_observation_window": "2026-10-19",
+        "sources": [
+          "S013",
+          "S016",
+          "S017"
+        ],
+        "assumptions": []
+      },
+      "O11": {
+        "id": "O11",
+        "provider": "Amazon Video UK",
+        "mode": "rent",
+        "price_gbp": "3.49",
+        "covers": [
+          "film_banshees_2022"
+        ],
+        "cycles": 0,
+        "ads": false,
+        "contract_id": null,
+        "price_observation_window": "2026-10-19",
+        "sources": [
+          "S015",
+          "S016",
+          "S017"
+        ],
+        "assumptions": []
+      },
+      "O12": {
+        "id": "O12",
+        "provider": "Amazon Video UK",
+        "mode": "buy",
+        "price_gbp": "11.99",
+        "covers": [
+          "film_banshees_2022"
+        ],
+        "cycles": 0,
+        "ads": false,
+        "contract_id": null,
+        "price_observation_window": "2026-10-19",
+        "sources": [
+          "S015",
+          "S016",
+          "S017"
+        ],
+        "assumptions": []
+      },
+      "O02": {
+        "id": "O02",
+        "provider": "Apple TV subscription",
+        "mode": "subscription",
+        "price_gbp": "9.99",
+        "covers": [
+          "tv_severance_2022_s1"
+        ],
+        "cycles": 1,
+        "ads": false,
+        "contract_id": "A_MONTH_APPLE",
+        "price_observation_window": "2026-10-19",
+        "sources": [
+          "S001",
+          "S002",
+          "S007"
+        ],
+        "assumptions": []
+      },
+      "O03": {
+        "id": "O03",
+        "provider": "BFI Player direct",
+        "mode": "subscription",
+        "price_gbp": "6.99",
+        "covers": [
+          "film_parasite_2019"
+        ],
+        "cycles": 1,
+        "ads": null,
+        "contract_id": "A_MONTH_BFI",
+        "price_observation_window": "2026-10-19",
+        "sources": [
+          "S003",
+          "S004"
+        ],
+        "assumptions": []
+      },
+      "O01": {
+        "id": "O01",
+        "provider": "Disney+",
+        "mode": "subscription",
+        "price_gbp": "11.99",
+        "covers": [
+          "tv_the_bear_2022_s1"
+        ],
+        "cycles": 1,
+        "ads": false,
+        "contract_id": "A_MONTH_DISNEY",
+        "price_observation_window": "2026-10-21",
+        "sources": [
+          "S006",
+          "S005",
+          "S018",
+          "S021"
+        ],
+        "assumptions": []
+      },
+      "O05": {
+        "id": "O05",
+        "provider": "NOW Cinema",
+        "mode": "subscription",
+        "price_gbp": "9.99",
+        "covers": [
+          "film_dune_part_two_2024"
+        ],
+        "cycles": 1,
+        "ads": true,
+        "contract_id": "A_MONTH_NOW",
+        "price_observation_window": "2026-10-22",
+        "sources": [
+          "S010",
+          "S012",
+          "S019"
+        ],
+        "assumptions": []
+      },
+      "O06": {
+        "id": "O06",
+        "provider": "NOW Cinema",
+        "mode": "subscription",
+        "price_gbp": "15.99",
+        "covers": [
+          "film_dune_part_two_2024"
+        ],
+        "cycles": 1,
+        "ads": false,
+        "contract_id": "A_MONTH_NOW",
+        "price_observation_window": "2026-10-22",
+        "sources": [
+          "S010",
+          "S011",
+          "S012",
+          "S019"
+        ],
+        "assumptions": [
+          "A_NOW_COMPOSITE",
+          "A_PROMO_TOLERANCE"
+        ]
+      },
+      "O04": {
+        "id": "O04",
+        "provider": "ITVX",
+        "mode": "free_with_ads",
+        "price_gbp": "0.00",
+        "covers": [
+          "film_parasite_2019"
+        ],
+        "cycles": 0,
+        "ads": true,
+        "contract_id": null,
+        "price_observation_window": null,
+        "sources": [
+          "S020",
+          "S009",
+          "S008"
+        ],
+        "assumptions": []
+      }
+    },
+    "model_assumptions": [
+      {
+        "id": "A_COVERAGE_LICENSE",
+        "statement": "Hypothetically expand the selected Apple TV monthly plan to the legal-title union, preserving its price and provider/interface structure."
+      },
+      {
+        "id": "A_FIXED_MARKET",
+        "statement": "Dated UK offers are held fixed over the model horizon. Observation dates are retained with sources. Future prices and catalogue rights are model conditions."
+      },
+      {
+        "id": "A_NOW_COMPOSITE",
+        "statement": "Represent Cinema plus Boost as a single provider tier with the summed recurring price. No separate add-on expiry, carryover, upgrades or sharing across other memberships is modelled."
+      },
+      {
+        "id": "A_PROMO_TOLERANCE",
+        "statement": "allow_ads=false excludes conventional on-demand ad breaks, but tolerates provider promotional trailers and documented limited promotional exceptions."
+      }
+    ],
+    "account_playback_tested": false,
+    "effective_offer_table": [
+      {
+        "id": "O02",
+        "provider": "Apple TV subscription",
+        "mode": "subscription",
+        "price_gbp": "9.99",
+        "covers": [
+          "film_banshees_2022",
+          "film_dune_part_two_2024",
+          "film_oppenheimer_2023",
+          "film_parasite_2019",
+          "tv_severance_2022_s1",
+          "tv_the_bear_2022_s1"
+        ],
+        "cycles": 1,
+        "ads": false,
+        "source_ids": [
+          "S001",
+          "S002",
+          "S003",
+          "S004",
+          "S005",
+          "S006",
+          "S007",
+          "S008",
+          "S009",
+          "S010",
+          "S011",
+          "S012",
+          "S013",
+          "S014",
+          "S015",
+          "S016",
+          "S017",
+          "S018",
+          "S019",
+          "S020",
+          "S021"
+        ],
+        "assumption_ids": [
+          "A_COVERAGE_LICENSE",
+          "A_NOW_COMPOSITE",
+          "A_PROMO_TOLERANCE"
+        ]
+      },
+      {
+        "id": "O03",
+        "provider": "BFI Player direct",
+        "mode": "subscription",
+        "price_gbp": "6.99",
+        "covers": [
+          "film_parasite_2019"
+        ],
+        "cycles": 1,
+        "ads": null,
+        "source_ids": [
+          "S003",
+          "S004"
+        ],
+        "assumption_ids": []
+      },
+      {
+        "id": "O01",
+        "provider": "Disney+",
+        "mode": "subscription",
+        "price_gbp": "11.99",
+        "covers": [
+          "tv_the_bear_2022_s1"
+        ],
+        "cycles": 1,
+        "ads": false,
+        "source_ids": [
+          "S006",
+          "S005",
+          "S018",
+          "S021"
+        ],
+        "assumption_ids": []
+      },
+      {
+        "id": "O05",
+        "provider": "NOW Cinema",
+        "mode": "subscription",
+        "price_gbp": "9.99",
+        "covers": [
+          "film_dune_part_two_2024"
+        ],
+        "cycles": 1,
+        "ads": true,
+        "source_ids": [
+          "S010",
+          "S012",
+          "S019"
+        ],
+        "assumption_ids": []
+      },
+      {
+        "id": "O06",
+        "provider": "NOW Cinema",
+        "mode": "subscription",
+        "price_gbp": "15.99",
+        "covers": [
+          "film_dune_part_two_2024"
+        ],
+        "cycles": 1,
+        "ads": false,
+        "source_ids": [
+          "S010",
+          "S011",
+          "S012",
+          "S019"
+        ],
+        "assumption_ids": [
+          "A_NOW_COMPOSITE",
+          "A_PROMO_TOLERANCE"
+        ]
+      },
+      {
+        "id": "O07",
+        "provider": "Amazon Video UK",
+        "mode": "rent",
+        "price_gbp": "3.49",
+        "covers": [
+          "film_dune_part_two_2024"
+        ],
+        "cycles": 0,
+        "ads": false,
+        "source_ids": [
+          "S014",
+          "S016",
+          "S017"
+        ],
+        "assumption_ids": []
+      },
+      {
+        "id": "O08",
+        "provider": "Amazon Video UK",
+        "mode": "buy",
+        "price_gbp": "9.99",
+        "covers": [
+          "film_dune_part_two_2024"
+        ],
+        "cycles": 0,
+        "ads": false,
+        "source_ids": [
+          "S014",
+          "S016",
+          "S017"
+        ],
+        "assumption_ids": []
+      },
+      {
+        "id": "O09",
+        "provider": "Amazon Video UK",
+        "mode": "rent",
+        "price_gbp": "3.49",
+        "covers": [
+          "film_oppenheimer_2023"
+        ],
+        "cycles": 0,
+        "ads": false,
+        "source_ids": [
+          "S013",
+          "S016",
+          "S017"
+        ],
+        "assumption_ids": []
+      },
+      {
+        "id": "O10",
+        "provider": "Amazon Video UK",
+        "mode": "buy",
+        "price_gbp": "7.99",
+        "covers": [
+          "film_oppenheimer_2023"
+        ],
+        "cycles": 0,
+        "ads": false,
+        "source_ids": [
+          "S013",
+          "S016",
+          "S017"
+        ],
+        "assumption_ids": []
+      },
+      {
+        "id": "O11",
+        "provider": "Amazon Video UK",
+        "mode": "rent",
+        "price_gbp": "3.49",
+        "covers": [
+          "film_banshees_2022"
+        ],
+        "cycles": 0,
+        "ads": false,
+        "source_ids": [
+          "S015",
+          "S016",
+          "S017"
+        ],
+        "assumption_ids": []
+      },
+      {
+        "id": "O12",
+        "provider": "Amazon Video UK",
+        "mode": "buy",
+        "price_gbp": "11.99",
+        "covers": [
+          "film_banshees_2022"
+        ],
+        "cycles": 0,
+        "ads": false,
+        "source_ids": [
+          "S015",
+          "S016",
+          "S017"
+        ],
+        "assumption_ids": []
+      },
+      {
+        "id": "O04",
+        "provider": "ITVX",
+        "mode": "free_with_ads",
+        "price_gbp": "0.00",
+        "covers": [
+          "film_parasite_2019"
+        ],
+        "cycles": 0,
+        "ads": true,
+        "source_ids": [
+          "S020",
+          "S009",
+          "S008"
+        ],
+        "assumption_ids": []
+      }
+    ],
+    "ads_semantics": "allow_ads=false excludes conventional on-demand ad breaks, but tolerates provider promotional trailers and documented limited promotional exceptions."
+  },
+  "engine_result": {
+    "engine_version": "household-finite-horizon-v1",
+    "household": {
+      "id": "oat_budget_gbp_10p00",
+      "horizon_cycles": 3,
+      "future_market": "frozen_snapshot_assumption",
+      "budgets_gbp": [
+        "10.00",
+        "10.00",
+        "10.00"
+      ],
+      "requests": [
+        {
+          "id": "r1",
+          "title_id": "film_dune_part_two_2024",
+          "arrival_cycle": 1,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r2",
+          "title_id": "film_oppenheimer_2023",
+          "arrival_cycle": 1,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r3",
+          "title_id": "film_parasite_2019",
+          "arrival_cycle": 2,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r4",
+          "title_id": "film_banshees_2022",
+          "arrival_cycle": 2,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r5",
+          "title_id": "tv_severance_2022_s1",
+          "arrival_cycle": 3,
+          "value": "10",
+          "max_deferral": 1
+        },
+        {
+          "id": "r6",
+          "title_id": "tv_the_bear_2022_s1",
+          "arrival_cycle": 3,
+          "value": "10",
+          "max_deferral": 1
+        }
+      ],
+      "money_weight": "1",
+      "delay_discount": "0.8",
+      "unlicensed_aversion": "5",
+      "unlicensed_effort": "1",
+      "legal_interface_cost": "1",
+      "subscription_activation_cost": "1",
+      "legal_only": false,
+      "unlicensed_requests": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6"
+      ],
+      "allow_ads": true,
+      "allow_annual_purchase": false,
+      "prefer_unlicensed_on_tie": false,
+      "initial_prepaid": [],
+      "contract_assumptions": {
+        "O02": {
+          "id": "A_MONTH_APPLE",
+          "statement": "One stylised renewable cycle for direct Apple TV; exact paid expiry and rejoining rules not fully established. Existing prices are not future guarantees."
+        },
+        "O03": {
+          "id": "A_MONTH_BFI",
+          "statement": "Use documented BFI ordinary monthly cancellation/renewal; align actual billing dates to stylised cycles. Source terms are dated September 2017."
+        },
+        "O01": {
+          "id": "A_MONTH_DISNEY",
+          "statement": "Assume the specific Disney+ Standard monthly offer has no longer minimum term. Exclude promotions; exact selected offer commitment remains unconfirmed."
+        },
+        "O05": {
+          "id": "A_MONTH_NOW",
+          "statement": "Use documented Fully Flexible monthly NOW terms, aligned to stylised cycle boundaries; exclude the six-month saver."
+        },
+        "O06": {
+          "id": "A_MONTH_NOW",
+          "statement": "Use documented Fully Flexible monthly NOW terms, aligned to stylised cycle boundaries; exclude the six-month saver."
+        }
+      },
+      "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated.",
+      "max_states": 100000,
+      "max_transitions": 2000000
+    },
+    "interpretation": "Synthetic conditional scenario, not calibrated UK behaviour, observed piracy or causal inference.",
+    "information": "Full fixed future request schedule; static snapshot future rights and prices are assumed.",
+    "candidate_uncertainties": [],
+    "initial_prepaid": [],
+    "contract_assumptions": {
+      "O02": {
+        "id": "A_MONTH_APPLE",
+        "statement": "One stylised renewable cycle for direct Apple TV; exact paid expiry and rejoining rules not fully established. Existing prices are not future guarantees."
+      },
+      "O03": {
+        "id": "A_MONTH_BFI",
+        "statement": "Use documented BFI ordinary monthly cancellation/renewal; align actual billing dates to stylised cycles. Source terms are dated September 2017."
+      },
+      "O01": {
+        "id": "A_MONTH_DISNEY",
+        "statement": "Assume the specific Disney+ Standard monthly offer has no longer minimum term. Exclude promotions; exact selected offer commitment remains unconfirmed."
+      },
+      "O05": {
+        "id": "A_MONTH_NOW",
+        "statement": "Use documented Fully Flexible monthly NOW terms, aligned to stylised cycle boundaries; exclude the six-month saver."
+      },
+      "O06": {
+        "id": "A_MONTH_NOW",
+        "statement": "Use documented Fully Flexible monthly NOW terms, aligned to stylised cycle boundaries; exclude the six-month saver."
+      }
+    },
+    "score_points": "37.03",
+    "cash_spend_gbp": "16.97",
+    "unlicensed_completions": 0,
+    "subscription_activations": 1,
+    "primary_score_optimal_plan_count": 1,
+    "tie_break": "score, lower cash, fewer unlicensed completions, fewer activations, canonical plan/actions",
+    "trace": [
+      {
+        "cycle": 1,
+        "budget_gbp": "10.00",
+        "cash_spend_gbp": "6.98",
+        "subscription_cash_gbp": "0.00",
+        "transaction_cash_gbp": "6.98",
+        "remaining_budget_gbp": "3.02",
+        "subscription_events": [],
+        "active_plans": [],
+        "paid_through_cycles": {},
+        "request_actions": [
+          {
+            "request_id": "r1",
+            "title_id": "film_dune_part_two_2024",
+            "action": "rent",
+            "offer_id": "O07",
+            "provider": "Amazon Video UK",
+            "source_ids": [
+              "S014",
+              "S016",
+              "S017"
+            ],
+            "assumption_ids": [],
+            "cash_gbp": "3.49",
+            "consumption_value_points": "10",
+            "unlicensed_penalty_points": "0"
+          },
+          {
+            "request_id": "r2",
+            "title_id": "film_oppenheimer_2023",
+            "action": "rent",
+            "offer_id": "O09",
+            "provider": "Amazon Video UK",
+            "source_ids": [
+              "S013",
+              "S016",
+              "S017"
+            ],
+            "assumption_ids": [],
+            "cash_gbp": "3.49",
+            "consumption_value_points": "10",
+            "unlicensed_penalty_points": "0"
+          }
+        ],
+        "legal_interfaces_used": [
+          "Amazon Video UK"
+        ],
+        "score_components": {
+          "consumption": "20",
+          "money_penalty": "6.98",
+          "interface_penalty": "1",
+          "activation_penalty": "0",
+          "unlicensed_penalty": "0"
+        },
+        "score_points": "12.02",
+        "decision_basis": "Part of the exact highest-scoring feasible full-horizon plan; declared tie-breaks applied. Not an observed consumer explanation."
+      },
+      {
+        "cycle": 2,
+        "budget_gbp": "10.00",
+        "cash_spend_gbp": "0.00",
+        "subscription_cash_gbp": "0.00",
+        "transaction_cash_gbp": "0.00",
+        "remaining_budget_gbp": "10.00",
+        "subscription_events": [],
+        "active_plans": [],
+        "paid_through_cycles": {},
+        "request_actions": [
+          {
+            "request_id": "r3",
+            "title_id": "film_parasite_2019",
+            "action": "free_with_ads",
+            "offer_id": "O04",
+            "provider": "ITVX",
+            "source_ids": [
+              "S020",
+              "S009",
+              "S008"
+            ],
+            "assumption_ids": [],
+            "cash_gbp": "0.00",
+            "consumption_value_points": "10",
+            "unlicensed_penalty_points": "0"
+          },
+          {
+            "request_id": "r4",
+            "title_id": "film_banshees_2022",
+            "offer_id": null,
+            "provider": null,
+            "source_ids": [],
+            "assumption_ids": [],
+            "action": "delay",
+            "cash_gbp": "0.00",
+            "consumption_value_points": "0",
+            "unlicensed_penalty_points": "0"
+          }
+        ],
+        "legal_interfaces_used": [
+          "ITVX"
+        ],
+        "score_components": {
+          "consumption": "10",
+          "money_penalty": "0",
+          "interface_penalty": "1",
+          "activation_penalty": "0",
+          "unlicensed_penalty": "0"
+        },
+        "score_points": "9",
+        "decision_basis": "Part of the exact highest-scoring feasible full-horizon plan; declared tie-breaks applied. Not an observed consumer explanation."
+      },
+      {
+        "cycle": 3,
+        "budget_gbp": "10.00",
+        "cash_spend_gbp": "9.99",
+        "subscription_cash_gbp": "9.99",
+        "transaction_cash_gbp": "0.00",
+        "remaining_budget_gbp": "0.01",
+        "subscription_events": [
+          {
+            "plan_id": "O02",
+            "provider": "Apple TV subscription",
+            "event": "new",
+            "charge_gbp": "9.99",
+            "paid_through_cycle": 3,
+            "source_ids": [
+              "S001",
+              "S002",
+              "S003",
+              "S004",
+              "S005",
+              "S006",
+              "S007",
+              "S008",
+              "S009",
+              "S010",
+              "S011",
+              "S012",
+              "S013",
+              "S014",
+              "S015",
+              "S016",
+              "S017",
+              "S018",
+              "S019",
+              "S020",
+              "S021"
+            ],
+            "entitlement_assumption_ids": [
+              "A_COVERAGE_LICENSE",
+              "A_NOW_COMPOSITE",
+              "A_PROMO_TOLERANCE"
+            ],
+            "contract_assumption_id": "A_MONTH_APPLE"
+          }
+        ],
+        "active_plans": [
+          "O02"
+        ],
+        "paid_through_cycles": {
+          "O02": 3
+        },
+        "request_actions": [
+          {
+            "request_id": "r4",
+            "title_id": "film_banshees_2022",
+            "action": "subscription_view",
+            "offer_id": "O02",
+            "provider": "Apple TV subscription",
+            "source_ids": [
+              "S001",
+              "S002",
+              "S003",
+              "S004",
+              "S005",
+              "S006",
+              "S007",
+              "S008",
+              "S009",
+              "S010",
+              "S011",
+              "S012",
+              "S013",
+              "S014",
+              "S015",
+              "S016",
+              "S017",
+              "S018",
+              "S019",
+              "S020",
+              "S021"
+            ],
+            "assumption_ids": [
+              "A_COVERAGE_LICENSE",
+              "A_NOW_COMPOSITE",
+              "A_PROMO_TOLERANCE"
+            ],
+            "cash_gbp": "0.00",
+            "consumption_value_points": "8",
+            "unlicensed_penalty_points": "0"
+          },
+          {
+            "request_id": "r5",
+            "title_id": "tv_severance_2022_s1",
+            "action": "subscription_view",
+            "offer_id": "O02",
+            "provider": "Apple TV subscription",
+            "source_ids": [
+              "S001",
+              "S002",
+              "S003",
+              "S004",
+              "S005",
+              "S006",
+              "S007",
+              "S008",
+              "S009",
+              "S010",
+              "S011",
+              "S012",
+              "S013",
+              "S014",
+              "S015",
+              "S016",
+              "S017",
+              "S018",
+              "S019",
+              "S020",
+              "S021"
+            ],
+            "assumption_ids": [
+              "A_COVERAGE_LICENSE",
+              "A_NOW_COMPOSITE",
+              "A_PROMO_TOLERANCE"
+            ],
+            "cash_gbp": "0.00",
+            "consumption_value_points": "10",
+            "unlicensed_penalty_points": "0"
+          },
+          {
+            "request_id": "r6",
+            "title_id": "tv_the_bear_2022_s1",
+            "action": "subscription_view",
+            "offer_id": "O02",
+            "provider": "Apple TV subscription",
+            "source_ids": [
+              "S001",
+              "S002",
+              "S003",
+              "S004",
+              "S005",
+              "S006",
+              "S007",
+              "S008",
+              "S009",
+              "S010",
+              "S011",
+              "S012",
+              "S013",
+              "S014",
+              "S015",
+              "S016",
+              "S017",
+              "S018",
+              "S019",
+              "S020",
+              "S021"
+            ],
+            "assumption_ids": [
+              "A_COVERAGE_LICENSE",
+              "A_NOW_COMPOSITE",
+              "A_PROMO_TOLERANCE"
+            ],
+            "cash_gbp": "0.00",
+            "consumption_value_points": "10",
+            "unlicensed_penalty_points": "0"
+          }
+        ],
+        "legal_interfaces_used": [
+          "Apple TV subscription"
+        ],
+        "score_components": {
+          "consumption": "28",
+          "money_penalty": "9.99",
+          "interface_penalty": "1",
+          "activation_penalty": "1",
+          "unlicensed_penalty": "0"
+        },
+        "score_points": "16.01",
+        "decision_basis": "Part of the exact highest-scoring feasible full-horizon plan; declared tie-breaks applied. Not an observed consumer explanation."
+      }
+    ],
+    "terminal_requests": [
+      {
+        "request_id": "r1",
+        "title_id": "film_dune_part_two_2024",
+        "arrival_cycle": 1,
+        "state": "completed_legal",
+        "exit_cycle": 1
+      },
+      {
+        "request_id": "r2",
+        "title_id": "film_oppenheimer_2023",
+        "arrival_cycle": 1,
+        "state": "completed_legal",
+        "exit_cycle": 1
+      },
+      {
+        "request_id": "r3",
+        "title_id": "film_parasite_2019",
+        "arrival_cycle": 2,
+        "state": "completed_legal",
+        "exit_cycle": 2
+      },
+      {
+        "request_id": "r4",
+        "title_id": "film_banshees_2022",
+        "arrival_cycle": 2,
+        "state": "completed_legal",
+        "exit_cycle": 3
+      },
+      {
+        "request_id": "r5",
+        "title_id": "tv_severance_2022_s1",
+        "arrival_cycle": 3,
+        "state": "completed_legal",
+        "exit_cycle": 3
+      },
+      {
+        "request_id": "r6",
+        "title_id": "tv_the_bear_2022_s1",
+        "arrival_cycle": 3,
+        "state": "completed_legal",
+        "exit_cycle": 3
+      }
+    ],
+    "terminal_counts": {
+      "completed_legal": 6,
+      "completed_unlicensed": 0,
+      "abandoned": 0,
+      "pending_right_censored": 0
+    },
+    "arrival_cohort_size": 6,
+    "delay_events": 1,
+    "unused_prepaid_after_horizon": {},
+    "solver": {
+      "method": "exact memoised finite-horizon enumeration",
+      "states": 23450,
+      "transitions": 177114,
+      "cache_hits": 104186,
+      "cache_misses": 23450
+    },
+    "dataset_id": "uk_film_tv",
+    "model_assumptions": [
+      {
+        "id": "A_COVERAGE_LICENSE",
+        "statement": "Hypothetically expand the selected Apple TV monthly plan to the legal-title union, preserving its price and provider/interface structure."
+      },
+      {
+        "id": "A_FIXED_MARKET",
+        "statement": "Dated UK offers are held fixed over the model horizon. Observation dates are retained with sources. Future prices and catalogue rights are model conditions."
+      },
+      {
+        "id": "A_NOW_COMPOSITE",
+        "statement": "Represent Cinema plus Boost as a single provider tier with the summed recurring price. No separate add-on expiry, carryover, upgrades or sharing across other memberships is modelled."
+      },
+      {
+        "id": "A_PROMO_TOLERANCE",
+        "statement": "allow_ads=false excludes conventional on-demand ad breaks, but tolerates provider promotional trailers and documented limited promotional exceptions."
+      }
+    ],
+    "input_sha256": {
+      "data/uk_market/market.json": "23923fcd4273ef54bab672ca44988d87abaae2beb75c9b52b2351e9d0a65943c",
+      "experiments/uk_case/inputs/protocol.json": "6dee61f4306091f3056ebe84ecd4a7c4c2624672f371e819357cb594a615bac7",
+      "experiments/uk_case/inputs/resource_limits.json": "0b1b1fe3db70416d63645a219fe653cb73e6f732545450e5041c2775ca83892f"
+    }
+  },
+  "trace_replay": {
+    "passed": true,
+    "checks": 126,
+    "method": "independent ledger and request-state replay; no planner transitions reused"
+  },
+  "ledger_reconciliation": {
+    "passed": true,
+    "household_cash_pence": 1697,
+    "cohort": 6
+  }
+}

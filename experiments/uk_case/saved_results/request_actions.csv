@@ -1,0 +1,1397 @@
+job_id,cycle,request_id,title_id,action,provider,offer_id,transaction_cash_gbp,source_ids,assumption_ids
+legal_only_main__baseline,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+legal_only_main__baseline,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+legal_only_main__baseline,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+legal_only_main__baseline,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+legal_only_main__baseline,3,r5,tv_severance_2022_s1,delay,,,0.00,,
+legal_only_main__baseline,3,r6,tv_the_bear_2022_s1,delay,,,0.00,,
+legal_only_main__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+legal_only_main__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+legal_only_main__price_075,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+legal_only_main__price_075,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+legal_only_main__price_075,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S007,SCENARIO_price_075
+legal_only_main__price_075,3,r6,tv_the_bear_2022_s1,delay,,,0.00,,
+legal_only_main__price_125,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+legal_only_main__price_125,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+legal_only_main__price_125,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+legal_only_main__price_125,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,4.36,S015|S016|S017,SCENARIO_price_125
+legal_only_main__price_125,3,r5,tv_severance_2022_s1,delay,,,0.00,,
+legal_only_main__price_125,3,r6,tv_the_bear_2022_s1,delay,,,0.00,,
+legal_only_main__coverage_anchor,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+legal_only_main__coverage_anchor,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+legal_only_main__coverage_anchor,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+legal_only_main__coverage_anchor,2,r4,film_banshees_2022,delay,,,0.00,,
+legal_only_main__coverage_anchor,3,r4,film_banshees_2022,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+legal_only_main__coverage_anchor,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+legal_only_main__coverage_anchor,3,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+legal_only_main__coordination_half,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+legal_only_main__coordination_half,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+legal_only_main__coordination_half,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+legal_only_main__coordination_half,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+legal_only_main__coordination_half,3,r5,tv_severance_2022_s1,delay,,,0.00,,
+legal_only_main__coordination_half,3,r6,tv_the_bear_2022_s1,delay,,,0.00,,
+legal_only_main__unified_5,1,r1,film_dune_part_two_2024,delay,,,0.00,,
+legal_only_main__unified_5,1,r2,film_oppenheimer_2023,delay,,,0.00,,
+legal_only_main__unified_5,2,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+legal_only_main__unified_5,2,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+legal_only_main__unified_5,2,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+legal_only_main__unified_5,2,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+legal_only_main__unified_5,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+legal_only_main__unified_5,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+legal_only_main__unified_10,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+legal_only_main__unified_10,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+legal_only_main__unified_10,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+legal_only_main__unified_10,2,r4,film_banshees_2022,delay,,,0.00,,
+legal_only_main__unified_10,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+legal_only_main__unified_10,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+legal_only_main__unified_10,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+legal_only_main__unified_15,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+legal_only_main__unified_15,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+legal_only_main__unified_15,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+legal_only_main__unified_15,2,r4,film_banshees_2022,delay,,,0.00,,
+legal_only_main__unified_15,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+legal_only_main__unified_15,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+legal_only_main__unified_15,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+legal_only_main__unified_20,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+legal_only_main__unified_20,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+legal_only_main__unified_20,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+legal_only_main__unified_20,2,r4,film_banshees_2022,delay,,,0.00,,
+legal_only_main__unified_20,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+legal_only_main__unified_20,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+legal_only_main__unified_20,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+unrestricted_reference_main__baseline,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+unrestricted_reference_main__baseline,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+unrestricted_reference_main__baseline,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+unrestricted_reference_main__baseline,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+unrestricted_reference_main__baseline,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+unrestricted_reference_main__baseline,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+unrestricted_reference_main__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+unrestricted_reference_main__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+unrestricted_reference_main__price_075,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+unrestricted_reference_main__price_075,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+unrestricted_reference_main__price_075,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+unrestricted_reference_main__price_075,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+unrestricted_reference_main__price_125,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+unrestricted_reference_main__price_125,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+unrestricted_reference_main__price_125,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+unrestricted_reference_main__price_125,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,4.36,S015|S016|S017,SCENARIO_price_125
+unrestricted_reference_main__price_125,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+unrestricted_reference_main__price_125,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+unrestricted_reference_main__coverage_anchor,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+unrestricted_reference_main__coverage_anchor,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+unrestricted_reference_main__coverage_anchor,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+unrestricted_reference_main__coverage_anchor,2,r4,film_banshees_2022,delay,,,0.00,,
+unrestricted_reference_main__coverage_anchor,3,r4,film_banshees_2022,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+unrestricted_reference_main__coverage_anchor,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+unrestricted_reference_main__coverage_anchor,3,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+unrestricted_reference_main__coordination_half,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+unrestricted_reference_main__coordination_half,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+unrestricted_reference_main__coordination_half,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+unrestricted_reference_main__coordination_half,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+unrestricted_reference_main__coordination_half,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+unrestricted_reference_main__coordination_half,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+unrestricted_reference_main__unified_5,1,r1,film_dune_part_two_2024,delay,,,0.00,,
+unrestricted_reference_main__unified_5,1,r2,film_oppenheimer_2023,delay,,,0.00,,
+unrestricted_reference_main__unified_5,2,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+unrestricted_reference_main__unified_5,2,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+unrestricted_reference_main__unified_5,2,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+unrestricted_reference_main__unified_5,2,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+unrestricted_reference_main__unified_5,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+unrestricted_reference_main__unified_5,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+unrestricted_reference_main__unified_10,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+unrestricted_reference_main__unified_10,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+unrestricted_reference_main__unified_10,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+unrestricted_reference_main__unified_10,2,r4,film_banshees_2022,delay,,,0.00,,
+unrestricted_reference_main__unified_10,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+unrestricted_reference_main__unified_10,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+unrestricted_reference_main__unified_10,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+unrestricted_reference_main__unified_15,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+unrestricted_reference_main__unified_15,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+unrestricted_reference_main__unified_15,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+unrestricted_reference_main__unified_15,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+unrestricted_reference_main__unified_15,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+unrestricted_reference_main__unified_15,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+unrestricted_reference_main__unified_20,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+unrestricted_reference_main__unified_20,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+unrestricted_reference_main__unified_20,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+unrestricted_reference_main__unified_20,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+unrestricted_reference_main__unified_20,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+unrestricted_reference_main__unified_20,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+ad_intolerant_main__baseline,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+ad_intolerant_main__baseline,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+ad_intolerant_main__baseline,2,r3,film_parasite_2019,unlicensed,,,0.00,,
+ad_intolerant_main__baseline,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+ad_intolerant_main__baseline,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+ad_intolerant_main__baseline,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+ad_intolerant_main__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+ad_intolerant_main__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+ad_intolerant_main__price_075,2,r3,film_parasite_2019,unlicensed,,,0.00,,
+ad_intolerant_main__price_075,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+ad_intolerant_main__price_075,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+ad_intolerant_main__price_075,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+ad_intolerant_main__price_125,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+ad_intolerant_main__price_125,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+ad_intolerant_main__price_125,2,r3,film_parasite_2019,unlicensed,,,0.00,,
+ad_intolerant_main__price_125,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,4.36,S015|S016|S017,SCENARIO_price_125
+ad_intolerant_main__price_125,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+ad_intolerant_main__price_125,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+ad_intolerant_main__coverage_anchor,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+ad_intolerant_main__coverage_anchor,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+ad_intolerant_main__coverage_anchor,2,r3,film_parasite_2019,delay,,,0.00,,
+ad_intolerant_main__coverage_anchor,2,r4,film_banshees_2022,delay,,,0.00,,
+ad_intolerant_main__coverage_anchor,3,r3,film_parasite_2019,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+ad_intolerant_main__coverage_anchor,3,r4,film_banshees_2022,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+ad_intolerant_main__coverage_anchor,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+ad_intolerant_main__coverage_anchor,3,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+ad_intolerant_main__coordination_half,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+ad_intolerant_main__coordination_half,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+ad_intolerant_main__coordination_half,2,r3,film_parasite_2019,unlicensed,,,0.00,,
+ad_intolerant_main__coordination_half,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+ad_intolerant_main__coordination_half,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+ad_intolerant_main__coordination_half,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+ad_intolerant_main__unified_5,1,r1,film_dune_part_two_2024,delay,,,0.00,,
+ad_intolerant_main__unified_5,1,r2,film_oppenheimer_2023,delay,,,0.00,,
+ad_intolerant_main__unified_5,2,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+ad_intolerant_main__unified_5,2,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+ad_intolerant_main__unified_5,2,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+ad_intolerant_main__unified_5,2,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+ad_intolerant_main__unified_5,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+ad_intolerant_main__unified_5,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+ad_intolerant_main__unified_10,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+ad_intolerant_main__unified_10,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+ad_intolerant_main__unified_10,2,r3,film_parasite_2019,delay,,,0.00,,
+ad_intolerant_main__unified_10,2,r4,film_banshees_2022,delay,,,0.00,,
+ad_intolerant_main__unified_10,3,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+ad_intolerant_main__unified_10,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+ad_intolerant_main__unified_10,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+ad_intolerant_main__unified_10,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+ad_intolerant_main__unified_15,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+ad_intolerant_main__unified_15,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+ad_intolerant_main__unified_15,2,r3,film_parasite_2019,delay,,,0.00,,
+ad_intolerant_main__unified_15,2,r4,film_banshees_2022,delay,,,0.00,,
+ad_intolerant_main__unified_15,3,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+ad_intolerant_main__unified_15,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+ad_intolerant_main__unified_15,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+ad_intolerant_main__unified_15,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+ad_intolerant_main__unified_20,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+ad_intolerant_main__unified_20,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+ad_intolerant_main__unified_20,2,r3,film_parasite_2019,unlicensed,,,0.00,,
+ad_intolerant_main__unified_20,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+ad_intolerant_main__unified_20,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+ad_intolerant_main__unified_20,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_10p00__baseline,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_budget_gbp_10p00__baseline,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_budget_gbp_10p00__baseline,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_budget_gbp_10p00__baseline,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_budget_gbp_10p00__baseline,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_10p00__baseline,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_10p00__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+oat_budget_gbp_10p00__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+oat_budget_gbp_10p00__price_075,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+oat_budget_gbp_10p00__price_075,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+oat_budget_gbp_10p00__price_075,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_10p00__price_075,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_10p00__price_125,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+oat_budget_gbp_10p00__price_125,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+oat_budget_gbp_10p00__price_125,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+oat_budget_gbp_10p00__price_125,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,4.36,S015|S016|S017,SCENARIO_price_125
+oat_budget_gbp_10p00__price_125,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_10p00__price_125,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_10p00__coverage_anchor,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_budget_gbp_10p00__coverage_anchor,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_budget_gbp_10p00__coverage_anchor,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_budget_gbp_10p00__coverage_anchor,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_budget_gbp_10p00__coverage_anchor,3,r4,film_banshees_2022,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_budget_gbp_10p00__coverage_anchor,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_budget_gbp_10p00__coverage_anchor,3,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_budget_gbp_10p00__coordination_half,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_budget_gbp_10p00__coordination_half,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_budget_gbp_10p00__coordination_half,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_budget_gbp_10p00__coordination_half,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_budget_gbp_10p00__coordination_half,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_10p00__coordination_half,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_10p00__unified_5,1,r1,film_dune_part_two_2024,delay,,,0.00,,
+oat_budget_gbp_10p00__unified_5,1,r2,film_oppenheimer_2023,delay,,,0.00,,
+oat_budget_gbp_10p00__unified_5,2,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_10p00__unified_5,2,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_10p00__unified_5,2,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_10p00__unified_5,2,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_10p00__unified_5,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_10p00__unified_5,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_10p00__unified_10,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_budget_gbp_10p00__unified_10,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_budget_gbp_10p00__unified_10,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_budget_gbp_10p00__unified_10,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_budget_gbp_10p00__unified_10,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_10p00__unified_10,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_10p00__unified_10,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_10p00__unified_15,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_budget_gbp_10p00__unified_15,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_budget_gbp_10p00__unified_15,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_budget_gbp_10p00__unified_15,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_budget_gbp_10p00__unified_15,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_10p00__unified_15,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_10p00__unified_20,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_budget_gbp_10p00__unified_20,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_budget_gbp_10p00__unified_20,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_budget_gbp_10p00__unified_20,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_budget_gbp_10p00__unified_20,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_10p00__unified_20,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_30p00__baseline,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_budget_gbp_30p00__baseline,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_budget_gbp_30p00__baseline,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_budget_gbp_30p00__baseline,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_budget_gbp_30p00__baseline,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_30p00__baseline,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_30p00__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+oat_budget_gbp_30p00__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+oat_budget_gbp_30p00__price_075,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+oat_budget_gbp_30p00__price_075,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+oat_budget_gbp_30p00__price_075,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_30p00__price_075,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_30p00__price_125,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+oat_budget_gbp_30p00__price_125,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+oat_budget_gbp_30p00__price_125,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+oat_budget_gbp_30p00__price_125,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,4.36,S015|S016|S017,SCENARIO_price_125
+oat_budget_gbp_30p00__price_125,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_30p00__price_125,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_30p00__coverage_anchor,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_budget_gbp_30p00__coverage_anchor,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_budget_gbp_30p00__coverage_anchor,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_budget_gbp_30p00__coverage_anchor,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_budget_gbp_30p00__coverage_anchor,3,r4,film_banshees_2022,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_budget_gbp_30p00__coverage_anchor,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_budget_gbp_30p00__coverage_anchor,3,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_budget_gbp_30p00__coordination_half,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_budget_gbp_30p00__coordination_half,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_budget_gbp_30p00__coordination_half,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_budget_gbp_30p00__coordination_half,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_budget_gbp_30p00__coordination_half,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_30p00__coordination_half,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_30p00__unified_5,1,r1,film_dune_part_two_2024,delay,,,0.00,,
+oat_budget_gbp_30p00__unified_5,1,r2,film_oppenheimer_2023,delay,,,0.00,,
+oat_budget_gbp_30p00__unified_5,2,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_30p00__unified_5,2,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_30p00__unified_5,2,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_30p00__unified_5,2,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_30p00__unified_5,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_30p00__unified_5,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_30p00__unified_10,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_budget_gbp_30p00__unified_10,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_budget_gbp_30p00__unified_10,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_budget_gbp_30p00__unified_10,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_budget_gbp_30p00__unified_10,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_30p00__unified_10,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_30p00__unified_10,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_30p00__unified_15,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_budget_gbp_30p00__unified_15,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_budget_gbp_30p00__unified_15,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_budget_gbp_30p00__unified_15,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_budget_gbp_30p00__unified_15,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_30p00__unified_15,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_30p00__unified_20,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_budget_gbp_30p00__unified_20,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_budget_gbp_30p00__unified_20,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_budget_gbp_30p00__unified_20,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_budget_gbp_30p00__unified_20,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_30p00__unified_20,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_50p00__baseline,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_budget_gbp_50p00__baseline,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_budget_gbp_50p00__baseline,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_budget_gbp_50p00__baseline,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_budget_gbp_50p00__baseline,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_50p00__baseline,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_50p00__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+oat_budget_gbp_50p00__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+oat_budget_gbp_50p00__price_075,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+oat_budget_gbp_50p00__price_075,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+oat_budget_gbp_50p00__price_075,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_50p00__price_075,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_50p00__price_125,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+oat_budget_gbp_50p00__price_125,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+oat_budget_gbp_50p00__price_125,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+oat_budget_gbp_50p00__price_125,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,4.36,S015|S016|S017,SCENARIO_price_125
+oat_budget_gbp_50p00__price_125,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_50p00__price_125,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_50p00__coverage_anchor,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_budget_gbp_50p00__coverage_anchor,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_budget_gbp_50p00__coverage_anchor,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_budget_gbp_50p00__coverage_anchor,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_budget_gbp_50p00__coverage_anchor,3,r4,film_banshees_2022,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_budget_gbp_50p00__coverage_anchor,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_budget_gbp_50p00__coverage_anchor,3,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_budget_gbp_50p00__coordination_half,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_budget_gbp_50p00__coordination_half,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_budget_gbp_50p00__coordination_half,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_budget_gbp_50p00__coordination_half,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_budget_gbp_50p00__coordination_half,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_50p00__coordination_half,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_50p00__unified_5,1,r1,film_dune_part_two_2024,delay,,,0.00,,
+oat_budget_gbp_50p00__unified_5,1,r2,film_oppenheimer_2023,delay,,,0.00,,
+oat_budget_gbp_50p00__unified_5,2,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_50p00__unified_5,2,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_50p00__unified_5,2,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_50p00__unified_5,2,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_50p00__unified_5,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_50p00__unified_5,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_50p00__unified_10,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_budget_gbp_50p00__unified_10,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_budget_gbp_50p00__unified_10,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_budget_gbp_50p00__unified_10,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_budget_gbp_50p00__unified_10,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_50p00__unified_10,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_50p00__unified_10,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_budget_gbp_50p00__unified_15,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_budget_gbp_50p00__unified_15,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_budget_gbp_50p00__unified_15,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_budget_gbp_50p00__unified_15,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_budget_gbp_50p00__unified_15,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_50p00__unified_15,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_50p00__unified_20,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_budget_gbp_50p00__unified_20,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_budget_gbp_50p00__unified_20,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_budget_gbp_50p00__unified_20,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_budget_gbp_50p00__unified_20,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_budget_gbp_50p00__unified_20,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_request_value_5__baseline,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_request_value_5__baseline,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_request_value_5__baseline,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_request_value_5__baseline,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_request_value_5__baseline,3,r5,tv_severance_2022_s1,delay,,,0.00,,
+oat_request_value_5__baseline,3,r6,tv_the_bear_2022_s1,delay,,,0.00,,
+oat_request_value_5__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+oat_request_value_5__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+oat_request_value_5__price_075,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+oat_request_value_5__price_075,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+oat_request_value_5__price_075,3,r5,tv_severance_2022_s1,delay,,,0.00,,
+oat_request_value_5__price_075,3,r6,tv_the_bear_2022_s1,delay,,,0.00,,
+oat_request_value_5__price_125,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+oat_request_value_5__price_125,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+oat_request_value_5__price_125,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+oat_request_value_5__price_125,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_request_value_5__price_125,3,r4,film_banshees_2022,abandon,,,0.00,,
+oat_request_value_5__price_125,3,r5,tv_severance_2022_s1,delay,,,0.00,,
+oat_request_value_5__price_125,3,r6,tv_the_bear_2022_s1,delay,,,0.00,,
+oat_request_value_5__coverage_anchor,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_request_value_5__coverage_anchor,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_request_value_5__coverage_anchor,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_request_value_5__coverage_anchor,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_request_value_5__coverage_anchor,3,r4,film_banshees_2022,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_request_value_5__coverage_anchor,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_request_value_5__coverage_anchor,3,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_request_value_5__coordination_half,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_request_value_5__coordination_half,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_request_value_5__coordination_half,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_request_value_5__coordination_half,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_request_value_5__coordination_half,3,r5,tv_severance_2022_s1,delay,,,0.00,,
+oat_request_value_5__coordination_half,3,r6,tv_the_bear_2022_s1,delay,,,0.00,,
+oat_request_value_5__unified_5,1,r1,film_dune_part_two_2024,delay,,,0.00,,
+oat_request_value_5__unified_5,1,r2,film_oppenheimer_2023,delay,,,0.00,,
+oat_request_value_5__unified_5,2,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_request_value_5__unified_5,2,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_request_value_5__unified_5,2,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_request_value_5__unified_5,2,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_request_value_5__unified_5,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_request_value_5__unified_5,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_request_value_5__unified_10,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_request_value_5__unified_10,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_request_value_5__unified_10,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_request_value_5__unified_10,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_request_value_5__unified_10,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_request_value_5__unified_10,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_request_value_5__unified_10,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_request_value_5__unified_15,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_request_value_5__unified_15,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_request_value_5__unified_15,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_request_value_5__unified_15,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_request_value_5__unified_15,3,r5,tv_severance_2022_s1,delay,,,0.00,,
+oat_request_value_5__unified_15,3,r6,tv_the_bear_2022_s1,delay,,,0.00,,
+oat_request_value_5__unified_20,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_request_value_5__unified_20,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_request_value_5__unified_20,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_request_value_5__unified_20,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_request_value_5__unified_20,3,r5,tv_severance_2022_s1,delay,,,0.00,,
+oat_request_value_5__unified_20,3,r6,tv_the_bear_2022_s1,delay,,,0.00,,
+oat_request_value_20__baseline,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_request_value_20__baseline,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_request_value_20__baseline,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_request_value_20__baseline,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_request_value_20__baseline,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_request_value_20__baseline,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_request_value_20__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+oat_request_value_20__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+oat_request_value_20__price_075,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+oat_request_value_20__price_075,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+oat_request_value_20__price_075,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_request_value_20__price_075,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_request_value_20__price_125,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+oat_request_value_20__price_125,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+oat_request_value_20__price_125,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+oat_request_value_20__price_125,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,4.36,S015|S016|S017,SCENARIO_price_125
+oat_request_value_20__price_125,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_request_value_20__price_125,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_request_value_20__coverage_anchor,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_request_value_20__coverage_anchor,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_request_value_20__coverage_anchor,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_request_value_20__coverage_anchor,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_request_value_20__coverage_anchor,3,r4,film_banshees_2022,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_request_value_20__coverage_anchor,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_request_value_20__coverage_anchor,3,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_request_value_20__coordination_half,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_request_value_20__coordination_half,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_request_value_20__coordination_half,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_request_value_20__coordination_half,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_request_value_20__coordination_half,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_request_value_20__coordination_half,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_request_value_20__unified_5,1,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_request_value_20__unified_5,1,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_request_value_20__unified_5,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_request_value_20__unified_5,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_request_value_20__unified_5,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_request_value_20__unified_5,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_request_value_20__unified_5,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_request_value_20__unified_10,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_request_value_20__unified_10,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_request_value_20__unified_10,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_request_value_20__unified_10,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_request_value_20__unified_10,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_request_value_20__unified_10,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_request_value_20__unified_10,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_request_value_20__unified_15,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_request_value_20__unified_15,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_request_value_20__unified_15,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_request_value_20__unified_15,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_request_value_20__unified_15,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_request_value_20__unified_15,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_request_value_20__unified_20,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_request_value_20__unified_20,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_request_value_20__unified_20,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_request_value_20__unified_20,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_request_value_20__unified_20,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_request_value_20__unified_20,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_0p5__baseline,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_money_weight_0p5__baseline,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_money_weight_0p5__baseline,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_money_weight_0p5__baseline,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_money_weight_0p5__baseline,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_0p5__baseline,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_0p5__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+oat_money_weight_0p5__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+oat_money_weight_0p5__price_075,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+oat_money_weight_0p5__price_075,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+oat_money_weight_0p5__price_075,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S007,SCENARIO_price_075
+oat_money_weight_0p5__price_075,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_0p5__price_125,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+oat_money_weight_0p5__price_125,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+oat_money_weight_0p5__price_125,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+oat_money_weight_0p5__price_125,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,4.36,S015|S016|S017,SCENARIO_price_125
+oat_money_weight_0p5__price_125,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_0p5__price_125,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_0p5__coverage_anchor,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_money_weight_0p5__coverage_anchor,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_money_weight_0p5__coverage_anchor,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_money_weight_0p5__coverage_anchor,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_money_weight_0p5__coverage_anchor,3,r4,film_banshees_2022,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_money_weight_0p5__coverage_anchor,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_money_weight_0p5__coverage_anchor,3,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_money_weight_0p5__coordination_half,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_money_weight_0p5__coordination_half,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_money_weight_0p5__coordination_half,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_money_weight_0p5__coordination_half,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_money_weight_0p5__coordination_half,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S007,
+oat_money_weight_0p5__coordination_half,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_0p5__unified_5,1,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_money_weight_0p5__unified_5,1,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_money_weight_0p5__unified_5,2,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_money_weight_0p5__unified_5,2,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_money_weight_0p5__unified_5,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_money_weight_0p5__unified_5,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_money_weight_0p5__unified_10,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_money_weight_0p5__unified_10,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_money_weight_0p5__unified_10,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_money_weight_0p5__unified_10,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_money_weight_0p5__unified_10,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_money_weight_0p5__unified_10,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_money_weight_0p5__unified_10,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_money_weight_0p5__unified_15,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_money_weight_0p5__unified_15,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_money_weight_0p5__unified_15,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_money_weight_0p5__unified_15,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_money_weight_0p5__unified_15,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_money_weight_0p5__unified_15,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_money_weight_0p5__unified_15,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_money_weight_0p5__unified_20,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_money_weight_0p5__unified_20,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_money_weight_0p5__unified_20,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_money_weight_0p5__unified_20,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_money_weight_0p5__unified_20,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_money_weight_0p5__unified_20,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_money_weight_0p5__unified_20,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_money_weight_2__baseline,1,r1,film_dune_part_two_2024,unlicensed,,,0.00,,
+oat_money_weight_2__baseline,1,r2,film_oppenheimer_2023,unlicensed,,,0.00,,
+oat_money_weight_2__baseline,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_money_weight_2__baseline,2,r4,film_banshees_2022,unlicensed,,,0.00,,
+oat_money_weight_2__baseline,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_2__baseline,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_2__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+oat_money_weight_2__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+oat_money_weight_2__price_075,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+oat_money_weight_2__price_075,2,r4,film_banshees_2022,unlicensed,,,0.00,,
+oat_money_weight_2__price_075,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_2__price_075,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_2__price_125,1,r1,film_dune_part_two_2024,unlicensed,,,0.00,,
+oat_money_weight_2__price_125,1,r2,film_oppenheimer_2023,unlicensed,,,0.00,,
+oat_money_weight_2__price_125,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+oat_money_weight_2__price_125,2,r4,film_banshees_2022,unlicensed,,,0.00,,
+oat_money_weight_2__price_125,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_2__price_125,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_2__coverage_anchor,1,r1,film_dune_part_two_2024,unlicensed,,,0.00,,
+oat_money_weight_2__coverage_anchor,1,r2,film_oppenheimer_2023,unlicensed,,,0.00,,
+oat_money_weight_2__coverage_anchor,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_money_weight_2__coverage_anchor,2,r4,film_banshees_2022,unlicensed,,,0.00,,
+oat_money_weight_2__coverage_anchor,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_2__coverage_anchor,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_2__coordination_half,1,r1,film_dune_part_two_2024,unlicensed,,,0.00,,
+oat_money_weight_2__coordination_half,1,r2,film_oppenheimer_2023,unlicensed,,,0.00,,
+oat_money_weight_2__coordination_half,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_money_weight_2__coordination_half,2,r4,film_banshees_2022,unlicensed,,,0.00,,
+oat_money_weight_2__coordination_half,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_2__coordination_half,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_2__unified_5,1,r1,film_dune_part_two_2024,unlicensed,,,0.00,,
+oat_money_weight_2__unified_5,1,r2,film_oppenheimer_2023,unlicensed,,,0.00,,
+oat_money_weight_2__unified_5,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_money_weight_2__unified_5,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_money_weight_2__unified_5,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_money_weight_2__unified_5,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_money_weight_2__unified_5,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_money_weight_2__unified_10,1,r1,film_dune_part_two_2024,unlicensed,,,0.00,,
+oat_money_weight_2__unified_10,1,r2,film_oppenheimer_2023,unlicensed,,,0.00,,
+oat_money_weight_2__unified_10,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_money_weight_2__unified_10,2,r4,film_banshees_2022,unlicensed,,,0.00,,
+oat_money_weight_2__unified_10,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_2__unified_10,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_2__unified_15,1,r1,film_dune_part_two_2024,unlicensed,,,0.00,,
+oat_money_weight_2__unified_15,1,r2,film_oppenheimer_2023,unlicensed,,,0.00,,
+oat_money_weight_2__unified_15,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_money_weight_2__unified_15,2,r4,film_banshees_2022,unlicensed,,,0.00,,
+oat_money_weight_2__unified_15,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_2__unified_15,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_2__unified_20,1,r1,film_dune_part_two_2024,unlicensed,,,0.00,,
+oat_money_weight_2__unified_20,1,r2,film_oppenheimer_2023,unlicensed,,,0.00,,
+oat_money_weight_2__unified_20,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_money_weight_2__unified_20,2,r4,film_banshees_2022,unlicensed,,,0.00,,
+oat_money_weight_2__unified_20,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_money_weight_2__unified_20,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_0p5__baseline,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_delay_discount_0p5__baseline,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_delay_discount_0p5__baseline,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_delay_discount_0p5__baseline,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_delay_discount_0p5__baseline,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_0p5__baseline,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_0p5__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+oat_delay_discount_0p5__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+oat_delay_discount_0p5__price_075,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+oat_delay_discount_0p5__price_075,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+oat_delay_discount_0p5__price_075,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_0p5__price_075,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_0p5__price_125,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+oat_delay_discount_0p5__price_125,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+oat_delay_discount_0p5__price_125,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+oat_delay_discount_0p5__price_125,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,4.36,S015|S016|S017,SCENARIO_price_125
+oat_delay_discount_0p5__price_125,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_0p5__price_125,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_0p5__coverage_anchor,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_delay_discount_0p5__coverage_anchor,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_delay_discount_0p5__coverage_anchor,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_delay_discount_0p5__coverage_anchor,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_delay_discount_0p5__coverage_anchor,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_delay_discount_0p5__coverage_anchor,3,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_delay_discount_0p5__coordination_half,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_delay_discount_0p5__coordination_half,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_delay_discount_0p5__coordination_half,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_delay_discount_0p5__coordination_half,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_delay_discount_0p5__coordination_half,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_0p5__coordination_half,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_0p5__unified_5,1,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_delay_discount_0p5__unified_5,1,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_delay_discount_0p5__unified_5,2,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_delay_discount_0p5__unified_5,2,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_delay_discount_0p5__unified_5,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_delay_discount_0p5__unified_5,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_delay_discount_0p5__unified_10,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_delay_discount_0p5__unified_10,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_delay_discount_0p5__unified_10,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_delay_discount_0p5__unified_10,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_delay_discount_0p5__unified_10,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_0p5__unified_10,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_0p5__unified_15,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_delay_discount_0p5__unified_15,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_delay_discount_0p5__unified_15,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_delay_discount_0p5__unified_15,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_delay_discount_0p5__unified_15,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_0p5__unified_15,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_0p5__unified_20,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_delay_discount_0p5__unified_20,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_delay_discount_0p5__unified_20,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_delay_discount_0p5__unified_20,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_delay_discount_0p5__unified_20,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_0p5__unified_20,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_1__baseline,1,r1,film_dune_part_two_2024,delay,,,0.00,,
+oat_delay_discount_1__baseline,1,r2,film_oppenheimer_2023,delay,,,0.00,,
+oat_delay_discount_1__baseline,2,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_delay_discount_1__baseline,2,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_delay_discount_1__baseline,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_delay_discount_1__baseline,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_delay_discount_1__baseline,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_1__baseline,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_1__price_075,1,r1,film_dune_part_two_2024,delay,,,0.00,,
+oat_delay_discount_1__price_075,1,r2,film_oppenheimer_2023,delay,,,0.00,,
+oat_delay_discount_1__price_075,2,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+oat_delay_discount_1__price_075,2,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+oat_delay_discount_1__price_075,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+oat_delay_discount_1__price_075,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+oat_delay_discount_1__price_075,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_1__price_075,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_1__price_125,1,r1,film_dune_part_two_2024,delay,,,0.00,,
+oat_delay_discount_1__price_125,1,r2,film_oppenheimer_2023,delay,,,0.00,,
+oat_delay_discount_1__price_125,2,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+oat_delay_discount_1__price_125,2,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+oat_delay_discount_1__price_125,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+oat_delay_discount_1__price_125,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,4.36,S015|S016|S017,SCENARIO_price_125
+oat_delay_discount_1__price_125,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_1__price_125,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_1__coverage_anchor,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_delay_discount_1__coverage_anchor,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_delay_discount_1__coverage_anchor,2,r3,film_parasite_2019,delay,,,0.00,,
+oat_delay_discount_1__coverage_anchor,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_delay_discount_1__coverage_anchor,3,r3,film_parasite_2019,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_delay_discount_1__coverage_anchor,3,r4,film_banshees_2022,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_delay_discount_1__coverage_anchor,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_delay_discount_1__coverage_anchor,3,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_delay_discount_1__coordination_half,1,r1,film_dune_part_two_2024,delay,,,0.00,,
+oat_delay_discount_1__coordination_half,1,r2,film_oppenheimer_2023,delay,,,0.00,,
+oat_delay_discount_1__coordination_half,2,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_delay_discount_1__coordination_half,2,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_delay_discount_1__coordination_half,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_delay_discount_1__coordination_half,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_delay_discount_1__coordination_half,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_1__coordination_half,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_1__unified_5,1,r1,film_dune_part_two_2024,delay,,,0.00,,
+oat_delay_discount_1__unified_5,1,r2,film_oppenheimer_2023,delay,,,0.00,,
+oat_delay_discount_1__unified_5,2,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_delay_discount_1__unified_5,2,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_delay_discount_1__unified_5,2,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_delay_discount_1__unified_5,2,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_delay_discount_1__unified_5,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_delay_discount_1__unified_5,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_delay_discount_1__unified_10,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_delay_discount_1__unified_10,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_delay_discount_1__unified_10,2,r3,film_parasite_2019,delay,,,0.00,,
+oat_delay_discount_1__unified_10,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_delay_discount_1__unified_10,3,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_delay_discount_1__unified_10,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_delay_discount_1__unified_10,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_delay_discount_1__unified_10,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_delay_discount_1__unified_15,1,r1,film_dune_part_two_2024,delay,,,0.00,,
+oat_delay_discount_1__unified_15,1,r2,film_oppenheimer_2023,delay,,,0.00,,
+oat_delay_discount_1__unified_15,2,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_delay_discount_1__unified_15,2,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_delay_discount_1__unified_15,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_delay_discount_1__unified_15,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_delay_discount_1__unified_15,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_1__unified_15,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_1__unified_20,1,r1,film_dune_part_two_2024,delay,,,0.00,,
+oat_delay_discount_1__unified_20,1,r2,film_oppenheimer_2023,delay,,,0.00,,
+oat_delay_discount_1__unified_20,2,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_delay_discount_1__unified_20,2,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_delay_discount_1__unified_20,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_delay_discount_1__unified_20,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_delay_discount_1__unified_20,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_delay_discount_1__unified_20,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__baseline,1,r1,film_dune_part_two_2024,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__baseline,1,r2,film_oppenheimer_2023,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__baseline,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_unlicensed_aversion_0__baseline,2,r4,film_banshees_2022,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__baseline,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__baseline,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__price_075,1,r1,film_dune_part_two_2024,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__price_075,1,r2,film_oppenheimer_2023,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__price_075,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+oat_unlicensed_aversion_0__price_075,2,r4,film_banshees_2022,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__price_075,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__price_075,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__price_125,1,r1,film_dune_part_two_2024,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__price_125,1,r2,film_oppenheimer_2023,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__price_125,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+oat_unlicensed_aversion_0__price_125,2,r4,film_banshees_2022,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__price_125,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__price_125,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__coverage_anchor,1,r1,film_dune_part_two_2024,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__coverage_anchor,1,r2,film_oppenheimer_2023,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__coverage_anchor,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_unlicensed_aversion_0__coverage_anchor,2,r4,film_banshees_2022,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__coverage_anchor,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__coverage_anchor,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__coordination_half,1,r1,film_dune_part_two_2024,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__coordination_half,1,r2,film_oppenheimer_2023,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__coordination_half,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_unlicensed_aversion_0__coordination_half,2,r4,film_banshees_2022,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__coordination_half,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__coordination_half,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__unified_5,1,r1,film_dune_part_two_2024,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__unified_5,1,r2,film_oppenheimer_2023,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__unified_5,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_unlicensed_aversion_0__unified_5,2,r4,film_banshees_2022,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__unified_5,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__unified_5,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__unified_10,1,r1,film_dune_part_two_2024,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__unified_10,1,r2,film_oppenheimer_2023,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__unified_10,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_unlicensed_aversion_0__unified_10,2,r4,film_banshees_2022,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__unified_10,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__unified_10,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__unified_15,1,r1,film_dune_part_two_2024,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__unified_15,1,r2,film_oppenheimer_2023,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__unified_15,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_unlicensed_aversion_0__unified_15,2,r4,film_banshees_2022,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__unified_15,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__unified_15,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__unified_20,1,r1,film_dune_part_two_2024,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__unified_20,1,r2,film_oppenheimer_2023,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__unified_20,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_unlicensed_aversion_0__unified_20,2,r4,film_banshees_2022,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__unified_20,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_0__unified_20,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_8__baseline,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_unlicensed_aversion_8__baseline,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_unlicensed_aversion_8__baseline,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_unlicensed_aversion_8__baseline,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_unlicensed_aversion_8__baseline,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_8__baseline,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_8__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+oat_unlicensed_aversion_8__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+oat_unlicensed_aversion_8__price_075,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+oat_unlicensed_aversion_8__price_075,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+oat_unlicensed_aversion_8__price_075,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_8__price_075,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_8__price_125,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+oat_unlicensed_aversion_8__price_125,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+oat_unlicensed_aversion_8__price_125,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+oat_unlicensed_aversion_8__price_125,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,4.36,S015|S016|S017,SCENARIO_price_125
+oat_unlicensed_aversion_8__price_125,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_8__price_125,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_8__coverage_anchor,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_unlicensed_aversion_8__coverage_anchor,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_unlicensed_aversion_8__coverage_anchor,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_unlicensed_aversion_8__coverage_anchor,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_unlicensed_aversion_8__coverage_anchor,3,r4,film_banshees_2022,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_unlicensed_aversion_8__coverage_anchor,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_unlicensed_aversion_8__coverage_anchor,3,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_unlicensed_aversion_8__coordination_half,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_unlicensed_aversion_8__coordination_half,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_unlicensed_aversion_8__coordination_half,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_unlicensed_aversion_8__coordination_half,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_unlicensed_aversion_8__coordination_half,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_8__coordination_half,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_8__unified_5,1,r1,film_dune_part_two_2024,delay,,,0.00,,
+oat_unlicensed_aversion_8__unified_5,1,r2,film_oppenheimer_2023,delay,,,0.00,,
+oat_unlicensed_aversion_8__unified_5,2,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_8__unified_5,2,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_8__unified_5,2,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_8__unified_5,2,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_8__unified_5,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_8__unified_5,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_8__unified_10,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_unlicensed_aversion_8__unified_10,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_unlicensed_aversion_8__unified_10,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_unlicensed_aversion_8__unified_10,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_unlicensed_aversion_8__unified_10,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_8__unified_10,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_8__unified_10,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_8__unified_15,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_unlicensed_aversion_8__unified_15,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_unlicensed_aversion_8__unified_15,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_unlicensed_aversion_8__unified_15,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_unlicensed_aversion_8__unified_15,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_8__unified_15,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_8__unified_15,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_8__unified_20,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_unlicensed_aversion_8__unified_20,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_unlicensed_aversion_8__unified_20,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_unlicensed_aversion_8__unified_20,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_unlicensed_aversion_8__unified_20,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_8__unified_20,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_unlicensed_aversion_15__baseline,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_unlicensed_aversion_15__baseline,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_unlicensed_aversion_15__baseline,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_unlicensed_aversion_15__baseline,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_unlicensed_aversion_15__baseline,3,r5,tv_severance_2022_s1,delay,,,0.00,,
+oat_unlicensed_aversion_15__baseline,3,r6,tv_the_bear_2022_s1,delay,,,0.00,,
+oat_unlicensed_aversion_15__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+oat_unlicensed_aversion_15__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+oat_unlicensed_aversion_15__price_075,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+oat_unlicensed_aversion_15__price_075,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+oat_unlicensed_aversion_15__price_075,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S007,SCENARIO_price_075
+oat_unlicensed_aversion_15__price_075,3,r6,tv_the_bear_2022_s1,delay,,,0.00,,
+oat_unlicensed_aversion_15__price_125,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+oat_unlicensed_aversion_15__price_125,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+oat_unlicensed_aversion_15__price_125,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+oat_unlicensed_aversion_15__price_125,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,4.36,S015|S016|S017,SCENARIO_price_125
+oat_unlicensed_aversion_15__price_125,3,r5,tv_severance_2022_s1,delay,,,0.00,,
+oat_unlicensed_aversion_15__price_125,3,r6,tv_the_bear_2022_s1,delay,,,0.00,,
+oat_unlicensed_aversion_15__coverage_anchor,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_unlicensed_aversion_15__coverage_anchor,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_unlicensed_aversion_15__coverage_anchor,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_unlicensed_aversion_15__coverage_anchor,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_unlicensed_aversion_15__coverage_anchor,3,r4,film_banshees_2022,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_unlicensed_aversion_15__coverage_anchor,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_unlicensed_aversion_15__coverage_anchor,3,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_unlicensed_aversion_15__coordination_half,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_unlicensed_aversion_15__coordination_half,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_unlicensed_aversion_15__coordination_half,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_unlicensed_aversion_15__coordination_half,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_unlicensed_aversion_15__coordination_half,3,r5,tv_severance_2022_s1,delay,,,0.00,,
+oat_unlicensed_aversion_15__coordination_half,3,r6,tv_the_bear_2022_s1,delay,,,0.00,,
+oat_unlicensed_aversion_15__unified_5,1,r1,film_dune_part_two_2024,delay,,,0.00,,
+oat_unlicensed_aversion_15__unified_5,1,r2,film_oppenheimer_2023,delay,,,0.00,,
+oat_unlicensed_aversion_15__unified_5,2,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_15__unified_5,2,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_15__unified_5,2,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_15__unified_5,2,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_15__unified_5,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_15__unified_5,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_15__unified_10,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_unlicensed_aversion_15__unified_10,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_unlicensed_aversion_15__unified_10,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_unlicensed_aversion_15__unified_10,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_unlicensed_aversion_15__unified_10,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_15__unified_10,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_15__unified_10,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_15__unified_15,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_unlicensed_aversion_15__unified_15,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_unlicensed_aversion_15__unified_15,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_unlicensed_aversion_15__unified_15,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_unlicensed_aversion_15__unified_15,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_15__unified_15,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_15__unified_15,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_15__unified_20,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_unlicensed_aversion_15__unified_20,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_unlicensed_aversion_15__unified_20,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_unlicensed_aversion_15__unified_20,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_unlicensed_aversion_15__unified_20,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_15__unified_20,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_unlicensed_aversion_15__unified_20,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_legal_interface_cost_0__baseline,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_legal_interface_cost_0__baseline,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_legal_interface_cost_0__baseline,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_legal_interface_cost_0__baseline,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_legal_interface_cost_0__baseline,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_0__baseline,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_0__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+oat_legal_interface_cost_0__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+oat_legal_interface_cost_0__price_075,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+oat_legal_interface_cost_0__price_075,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+oat_legal_interface_cost_0__price_075,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_0__price_075,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_0__price_125,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+oat_legal_interface_cost_0__price_125,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+oat_legal_interface_cost_0__price_125,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+oat_legal_interface_cost_0__price_125,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,4.36,S015|S016|S017,SCENARIO_price_125
+oat_legal_interface_cost_0__price_125,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_0__price_125,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_0__coverage_anchor,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_legal_interface_cost_0__coverage_anchor,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_legal_interface_cost_0__coverage_anchor,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_legal_interface_cost_0__coverage_anchor,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_legal_interface_cost_0__coverage_anchor,3,r4,film_banshees_2022,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_legal_interface_cost_0__coverage_anchor,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_legal_interface_cost_0__coverage_anchor,3,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_legal_interface_cost_0__coordination_half,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_legal_interface_cost_0__coordination_half,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_legal_interface_cost_0__coordination_half,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_legal_interface_cost_0__coordination_half,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_legal_interface_cost_0__coordination_half,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_0__coordination_half,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_0__unified_5,1,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_legal_interface_cost_0__unified_5,1,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_legal_interface_cost_0__unified_5,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_legal_interface_cost_0__unified_5,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_legal_interface_cost_0__unified_5,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_legal_interface_cost_0__unified_5,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_legal_interface_cost_0__unified_5,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_legal_interface_cost_0__unified_10,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_legal_interface_cost_0__unified_10,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_legal_interface_cost_0__unified_10,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_legal_interface_cost_0__unified_10,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_legal_interface_cost_0__unified_10,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_legal_interface_cost_0__unified_10,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_legal_interface_cost_0__unified_10,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_legal_interface_cost_0__unified_15,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_legal_interface_cost_0__unified_15,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_legal_interface_cost_0__unified_15,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_legal_interface_cost_0__unified_15,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_legal_interface_cost_0__unified_15,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_0__unified_15,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_0__unified_20,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_legal_interface_cost_0__unified_20,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_legal_interface_cost_0__unified_20,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_legal_interface_cost_0__unified_20,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_legal_interface_cost_0__unified_20,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_0__unified_20,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_3__baseline,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_legal_interface_cost_3__baseline,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_legal_interface_cost_3__baseline,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_legal_interface_cost_3__baseline,2,r4,film_banshees_2022,unlicensed,,,0.00,,
+oat_legal_interface_cost_3__baseline,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_3__baseline,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_3__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+oat_legal_interface_cost_3__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+oat_legal_interface_cost_3__price_075,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+oat_legal_interface_cost_3__price_075,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+oat_legal_interface_cost_3__price_075,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_3__price_075,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_3__price_125,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+oat_legal_interface_cost_3__price_125,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+oat_legal_interface_cost_3__price_125,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+oat_legal_interface_cost_3__price_125,2,r4,film_banshees_2022,unlicensed,,,0.00,,
+oat_legal_interface_cost_3__price_125,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_3__price_125,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_3__coverage_anchor,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_legal_interface_cost_3__coverage_anchor,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_legal_interface_cost_3__coverage_anchor,2,r3,film_parasite_2019,delay,,,0.00,,
+oat_legal_interface_cost_3__coverage_anchor,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_legal_interface_cost_3__coverage_anchor,3,r3,film_parasite_2019,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_legal_interface_cost_3__coverage_anchor,3,r4,film_banshees_2022,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_legal_interface_cost_3__coverage_anchor,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_legal_interface_cost_3__coverage_anchor,3,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_legal_interface_cost_3__coordination_half,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_legal_interface_cost_3__coordination_half,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_legal_interface_cost_3__coordination_half,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_legal_interface_cost_3__coordination_half,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_legal_interface_cost_3__coordination_half,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_3__coordination_half,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_3__unified_5,1,r1,film_dune_part_two_2024,delay,,,0.00,,
+oat_legal_interface_cost_3__unified_5,1,r2,film_oppenheimer_2023,delay,,,0.00,,
+oat_legal_interface_cost_3__unified_5,2,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_legal_interface_cost_3__unified_5,2,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_legal_interface_cost_3__unified_5,2,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_legal_interface_cost_3__unified_5,2,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_legal_interface_cost_3__unified_5,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_legal_interface_cost_3__unified_5,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_legal_interface_cost_3__unified_10,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_legal_interface_cost_3__unified_10,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_legal_interface_cost_3__unified_10,2,r3,film_parasite_2019,delay,,,0.00,,
+oat_legal_interface_cost_3__unified_10,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_legal_interface_cost_3__unified_10,3,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_legal_interface_cost_3__unified_10,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_legal_interface_cost_3__unified_10,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_legal_interface_cost_3__unified_10,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_legal_interface_cost_3__unified_15,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_legal_interface_cost_3__unified_15,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_legal_interface_cost_3__unified_15,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_legal_interface_cost_3__unified_15,2,r4,film_banshees_2022,unlicensed,,,0.00,,
+oat_legal_interface_cost_3__unified_15,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_3__unified_15,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_3__unified_20,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_legal_interface_cost_3__unified_20,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_legal_interface_cost_3__unified_20,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_legal_interface_cost_3__unified_20,2,r4,film_banshees_2022,unlicensed,,,0.00,,
+oat_legal_interface_cost_3__unified_20,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_legal_interface_cost_3__unified_20,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_0__baseline,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_subscription_activation_cost_0__baseline,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_subscription_activation_cost_0__baseline,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_subscription_activation_cost_0__baseline,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_subscription_activation_cost_0__baseline,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_0__baseline,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_0__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+oat_subscription_activation_cost_0__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+oat_subscription_activation_cost_0__price_075,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+oat_subscription_activation_cost_0__price_075,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+oat_subscription_activation_cost_0__price_075,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_0__price_075,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_0__price_125,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+oat_subscription_activation_cost_0__price_125,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+oat_subscription_activation_cost_0__price_125,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+oat_subscription_activation_cost_0__price_125,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,4.36,S015|S016|S017,SCENARIO_price_125
+oat_subscription_activation_cost_0__price_125,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_0__price_125,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_0__coverage_anchor,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_subscription_activation_cost_0__coverage_anchor,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_subscription_activation_cost_0__coverage_anchor,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_subscription_activation_cost_0__coverage_anchor,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_subscription_activation_cost_0__coverage_anchor,3,r4,film_banshees_2022,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_subscription_activation_cost_0__coverage_anchor,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_subscription_activation_cost_0__coverage_anchor,3,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_subscription_activation_cost_0__coordination_half,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_subscription_activation_cost_0__coordination_half,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_subscription_activation_cost_0__coordination_half,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_subscription_activation_cost_0__coordination_half,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_subscription_activation_cost_0__coordination_half,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_0__coordination_half,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_0__unified_5,1,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_subscription_activation_cost_0__unified_5,1,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_subscription_activation_cost_0__unified_5,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_subscription_activation_cost_0__unified_5,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_subscription_activation_cost_0__unified_5,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_subscription_activation_cost_0__unified_5,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_subscription_activation_cost_0__unified_5,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_subscription_activation_cost_0__unified_10,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_subscription_activation_cost_0__unified_10,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_subscription_activation_cost_0__unified_10,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_subscription_activation_cost_0__unified_10,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_subscription_activation_cost_0__unified_10,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_subscription_activation_cost_0__unified_10,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_subscription_activation_cost_0__unified_10,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_subscription_activation_cost_0__unified_15,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_subscription_activation_cost_0__unified_15,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_subscription_activation_cost_0__unified_15,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_subscription_activation_cost_0__unified_15,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_subscription_activation_cost_0__unified_15,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_0__unified_15,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_0__unified_20,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_subscription_activation_cost_0__unified_20,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_subscription_activation_cost_0__unified_20,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_subscription_activation_cost_0__unified_20,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_subscription_activation_cost_0__unified_20,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_0__unified_20,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_3__baseline,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_subscription_activation_cost_3__baseline,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_subscription_activation_cost_3__baseline,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_subscription_activation_cost_3__baseline,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_subscription_activation_cost_3__baseline,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_3__baseline,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_3__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+oat_subscription_activation_cost_3__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+oat_subscription_activation_cost_3__price_075,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+oat_subscription_activation_cost_3__price_075,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+oat_subscription_activation_cost_3__price_075,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_3__price_075,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_3__price_125,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+oat_subscription_activation_cost_3__price_125,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+oat_subscription_activation_cost_3__price_125,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+oat_subscription_activation_cost_3__price_125,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,4.36,S015|S016|S017,SCENARIO_price_125
+oat_subscription_activation_cost_3__price_125,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_3__price_125,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_3__coverage_anchor,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_subscription_activation_cost_3__coverage_anchor,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_subscription_activation_cost_3__coverage_anchor,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_subscription_activation_cost_3__coverage_anchor,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_subscription_activation_cost_3__coverage_anchor,3,r4,film_banshees_2022,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_subscription_activation_cost_3__coverage_anchor,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_subscription_activation_cost_3__coverage_anchor,3,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_subscription_activation_cost_3__coordination_half,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_subscription_activation_cost_3__coordination_half,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_subscription_activation_cost_3__coordination_half,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_subscription_activation_cost_3__coordination_half,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_subscription_activation_cost_3__coordination_half,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_3__coordination_half,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_3__unified_5,1,r1,film_dune_part_two_2024,delay,,,0.00,,
+oat_subscription_activation_cost_3__unified_5,1,r2,film_oppenheimer_2023,delay,,,0.00,,
+oat_subscription_activation_cost_3__unified_5,2,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_subscription_activation_cost_3__unified_5,2,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_subscription_activation_cost_3__unified_5,2,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_subscription_activation_cost_3__unified_5,2,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_subscription_activation_cost_3__unified_5,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_subscription_activation_cost_3__unified_5,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_subscription_activation_cost_3__unified_10,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_subscription_activation_cost_3__unified_10,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_subscription_activation_cost_3__unified_10,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_subscription_activation_cost_3__unified_10,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_subscription_activation_cost_3__unified_10,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_subscription_activation_cost_3__unified_10,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_subscription_activation_cost_3__unified_10,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_subscription_activation_cost_3__unified_15,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_subscription_activation_cost_3__unified_15,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_subscription_activation_cost_3__unified_15,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_subscription_activation_cost_3__unified_15,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_subscription_activation_cost_3__unified_15,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_3__unified_15,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_3__unified_20,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_subscription_activation_cost_3__unified_20,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_subscription_activation_cost_3__unified_20,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_subscription_activation_cost_3__unified_20,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_subscription_activation_cost_3__unified_20,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_subscription_activation_cost_3__unified_20,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_0__baseline,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_max_deferral_0__baseline,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_max_deferral_0__baseline,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_max_deferral_0__baseline,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_max_deferral_0__baseline,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_0__baseline,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_0__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+oat_max_deferral_0__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+oat_max_deferral_0__price_075,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+oat_max_deferral_0__price_075,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+oat_max_deferral_0__price_075,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_0__price_075,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_0__price_125,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+oat_max_deferral_0__price_125,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+oat_max_deferral_0__price_125,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+oat_max_deferral_0__price_125,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,4.36,S015|S016|S017,SCENARIO_price_125
+oat_max_deferral_0__price_125,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_0__price_125,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_0__coverage_anchor,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_max_deferral_0__coverage_anchor,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_max_deferral_0__coverage_anchor,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_max_deferral_0__coverage_anchor,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_max_deferral_0__coverage_anchor,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_max_deferral_0__coverage_anchor,3,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_max_deferral_0__coordination_half,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_max_deferral_0__coordination_half,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_max_deferral_0__coordination_half,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_max_deferral_0__coordination_half,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_max_deferral_0__coordination_half,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_0__coordination_half,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_0__unified_5,1,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_max_deferral_0__unified_5,1,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_max_deferral_0__unified_5,2,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_max_deferral_0__unified_5,2,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_max_deferral_0__unified_5,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_max_deferral_0__unified_5,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_max_deferral_0__unified_10,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_max_deferral_0__unified_10,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_max_deferral_0__unified_10,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_max_deferral_0__unified_10,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_max_deferral_0__unified_10,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_0__unified_10,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_0__unified_15,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_max_deferral_0__unified_15,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_max_deferral_0__unified_15,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_max_deferral_0__unified_15,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_max_deferral_0__unified_15,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_0__unified_15,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_0__unified_20,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_max_deferral_0__unified_20,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_max_deferral_0__unified_20,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_max_deferral_0__unified_20,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_max_deferral_0__unified_20,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_0__unified_20,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_2__baseline,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_max_deferral_2__baseline,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_max_deferral_2__baseline,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_max_deferral_2__baseline,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_max_deferral_2__baseline,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_2__baseline,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_2__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+oat_max_deferral_2__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+oat_max_deferral_2__price_075,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+oat_max_deferral_2__price_075,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+oat_max_deferral_2__price_075,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_2__price_075,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_2__price_125,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+oat_max_deferral_2__price_125,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+oat_max_deferral_2__price_125,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+oat_max_deferral_2__price_125,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,4.36,S015|S016|S017,SCENARIO_price_125
+oat_max_deferral_2__price_125,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_2__price_125,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_2__coverage_anchor,1,r1,film_dune_part_two_2024,delay,,,0.00,,
+oat_max_deferral_2__coverage_anchor,1,r2,film_oppenheimer_2023,delay,,,0.00,,
+oat_max_deferral_2__coverage_anchor,2,r1,film_dune_part_two_2024,delay,,,0.00,,
+oat_max_deferral_2__coverage_anchor,2,r2,film_oppenheimer_2023,delay,,,0.00,,
+oat_max_deferral_2__coverage_anchor,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_max_deferral_2__coverage_anchor,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_max_deferral_2__coverage_anchor,3,r1,film_dune_part_two_2024,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_max_deferral_2__coverage_anchor,3,r2,film_oppenheimer_2023,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_max_deferral_2__coverage_anchor,3,r4,film_banshees_2022,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_max_deferral_2__coverage_anchor,3,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_max_deferral_2__coverage_anchor,3,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+oat_max_deferral_2__coordination_half,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_max_deferral_2__coordination_half,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_max_deferral_2__coordination_half,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_max_deferral_2__coordination_half,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_max_deferral_2__coordination_half,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_2__coordination_half,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_2__unified_5,1,r1,film_dune_part_two_2024,delay,,,0.00,,
+oat_max_deferral_2__unified_5,1,r2,film_oppenheimer_2023,delay,,,0.00,,
+oat_max_deferral_2__unified_5,2,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_max_deferral_2__unified_5,2,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_max_deferral_2__unified_5,2,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_max_deferral_2__unified_5,2,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_max_deferral_2__unified_5,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_max_deferral_2__unified_5,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_max_deferral_2__unified_10,1,r1,film_dune_part_two_2024,delay,,,0.00,,
+oat_max_deferral_2__unified_10,1,r2,film_oppenheimer_2023,delay,,,0.00,,
+oat_max_deferral_2__unified_10,2,r1,film_dune_part_two_2024,delay,,,0.00,,
+oat_max_deferral_2__unified_10,2,r2,film_oppenheimer_2023,delay,,,0.00,,
+oat_max_deferral_2__unified_10,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_max_deferral_2__unified_10,2,r4,film_banshees_2022,delay,,,0.00,,
+oat_max_deferral_2__unified_10,3,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_max_deferral_2__unified_10,3,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_max_deferral_2__unified_10,3,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_max_deferral_2__unified_10,3,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_max_deferral_2__unified_10,3,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+oat_max_deferral_2__unified_15,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_max_deferral_2__unified_15,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_max_deferral_2__unified_15,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_max_deferral_2__unified_15,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_max_deferral_2__unified_15,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_2__unified_15,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_2__unified_20,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+oat_max_deferral_2__unified_20,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+oat_max_deferral_2__unified_20,2,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+oat_max_deferral_2__unified_20,2,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+oat_max_deferral_2__unified_20,3,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+oat_max_deferral_2__unified_20,3,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_1__baseline,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+common_cohort_horizon_1__baseline,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+common_cohort_horizon_1__baseline,1,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+common_cohort_horizon_1__baseline,1,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+common_cohort_horizon_1__baseline,1,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_1__baseline,1,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_1__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+common_cohort_horizon_1__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+common_cohort_horizon_1__price_075,1,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+common_cohort_horizon_1__price_075,1,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+common_cohort_horizon_1__price_075,1,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_1__price_075,1,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_1__price_125,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+common_cohort_horizon_1__price_125,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+common_cohort_horizon_1__price_125,1,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+common_cohort_horizon_1__price_125,1,r4,film_banshees_2022,rent,Amazon Video UK,O11,4.36,S015|S016|S017,SCENARIO_price_125
+common_cohort_horizon_1__price_125,1,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_1__price_125,1,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_1__coverage_anchor,1,r1,film_dune_part_two_2024,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+common_cohort_horizon_1__coverage_anchor,1,r2,film_oppenheimer_2023,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+common_cohort_horizon_1__coverage_anchor,1,r3,film_parasite_2019,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+common_cohort_horizon_1__coverage_anchor,1,r4,film_banshees_2022,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+common_cohort_horizon_1__coverage_anchor,1,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+common_cohort_horizon_1__coverage_anchor,1,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+common_cohort_horizon_1__coordination_half,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+common_cohort_horizon_1__coordination_half,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+common_cohort_horizon_1__coordination_half,1,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+common_cohort_horizon_1__coordination_half,1,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+common_cohort_horizon_1__coordination_half,1,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_1__coordination_half,1,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_1__unified_5,1,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_5,1,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_5,1,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_5,1,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_5,1,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_5,1,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_10,1,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_10,1,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_10,1,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_10,1,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_10,1,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_10,1,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_15,1,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_15,1,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_15,1,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_15,1,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_15,1,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_15,1,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_20,1,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_20,1,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_20,1,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_20,1,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_20,1,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_1__unified_20,1,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__baseline,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+common_cohort_horizon_3__baseline,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+common_cohort_horizon_3__baseline,1,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+common_cohort_horizon_3__baseline,1,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+common_cohort_horizon_3__baseline,1,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_3__baseline,1,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_3__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+common_cohort_horizon_3__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+common_cohort_horizon_3__price_075,1,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+common_cohort_horizon_3__price_075,1,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+common_cohort_horizon_3__price_075,1,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_3__price_075,1,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_3__price_125,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+common_cohort_horizon_3__price_125,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+common_cohort_horizon_3__price_125,1,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+common_cohort_horizon_3__price_125,1,r4,film_banshees_2022,rent,Amazon Video UK,O11,4.36,S015|S016|S017,SCENARIO_price_125
+common_cohort_horizon_3__price_125,1,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_3__price_125,1,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_3__coverage_anchor,1,r1,film_dune_part_two_2024,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+common_cohort_horizon_3__coverage_anchor,1,r2,film_oppenheimer_2023,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+common_cohort_horizon_3__coverage_anchor,1,r3,film_parasite_2019,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+common_cohort_horizon_3__coverage_anchor,1,r4,film_banshees_2022,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+common_cohort_horizon_3__coverage_anchor,1,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+common_cohort_horizon_3__coverage_anchor,1,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+common_cohort_horizon_3__coordination_half,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+common_cohort_horizon_3__coordination_half,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+common_cohort_horizon_3__coordination_half,1,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+common_cohort_horizon_3__coordination_half,1,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+common_cohort_horizon_3__coordination_half,1,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_3__coordination_half,1,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_3__unified_5,1,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_5,1,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_5,1,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_5,1,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_5,1,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_5,1,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_10,1,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_10,1,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_10,1,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_10,1,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_10,1,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_10,1,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_15,1,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_15,1,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_15,1,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_15,1,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_15,1,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_15,1,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_20,1,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_20,1,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_20,1,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_20,1,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_20,1,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_3__unified_20,1,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__baseline,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+common_cohort_horizon_6__baseline,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+common_cohort_horizon_6__baseline,1,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+common_cohort_horizon_6__baseline,1,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+common_cohort_horizon_6__baseline,1,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_6__baseline,1,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_6__price_075,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,2.62,S014|S016|S017,SCENARIO_price_075
+common_cohort_horizon_6__price_075,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,2.62,S013|S016|S017,SCENARIO_price_075
+common_cohort_horizon_6__price_075,1,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_075
+common_cohort_horizon_6__price_075,1,r4,film_banshees_2022,rent,Amazon Video UK,O11,2.62,S015|S016|S017,SCENARIO_price_075
+common_cohort_horizon_6__price_075,1,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_6__price_075,1,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_6__price_125,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,4.36,S014|S016|S017,SCENARIO_price_125
+common_cohort_horizon_6__price_125,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,4.36,S013|S016|S017,SCENARIO_price_125
+common_cohort_horizon_6__price_125,1,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,SCENARIO_price_125
+common_cohort_horizon_6__price_125,1,r4,film_banshees_2022,rent,Amazon Video UK,O11,4.36,S015|S016|S017,SCENARIO_price_125
+common_cohort_horizon_6__price_125,1,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_6__price_125,1,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_6__coverage_anchor,1,r1,film_dune_part_two_2024,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+common_cohort_horizon_6__coverage_anchor,1,r2,film_oppenheimer_2023,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+common_cohort_horizon_6__coverage_anchor,1,r3,film_parasite_2019,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+common_cohort_horizon_6__coverage_anchor,1,r4,film_banshees_2022,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+common_cohort_horizon_6__coverage_anchor,1,r5,tv_severance_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+common_cohort_horizon_6__coverage_anchor,1,r6,tv_the_bear_2022_s1,subscription_view,Apple TV subscription,O02,0.00,S001|S002|S003|S004|S005|S006|S007|S008|S009|S010|S011|S012|S013|S014|S015|S016|S017|S018|S019|S020|S021,A_COVERAGE_LICENSE|A_NOW_COMPOSITE|A_PROMO_TOLERANCE
+common_cohort_horizon_6__coordination_half,1,r1,film_dune_part_two_2024,rent,Amazon Video UK,O07,3.49,S014|S016|S017,
+common_cohort_horizon_6__coordination_half,1,r2,film_oppenheimer_2023,rent,Amazon Video UK,O09,3.49,S013|S016|S017,
+common_cohort_horizon_6__coordination_half,1,r3,film_parasite_2019,free_with_ads,ITVX,O04,0.00,S020|S009|S008,
+common_cohort_horizon_6__coordination_half,1,r4,film_banshees_2022,rent,Amazon Video UK,O11,3.49,S015|S016|S017,
+common_cohort_horizon_6__coordination_half,1,r5,tv_severance_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_6__coordination_half,1,r6,tv_the_bear_2022_s1,unlicensed,,,0.00,,
+common_cohort_horizon_6__unified_5,1,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_5,1,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_5,1,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_5,1,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_5,1,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_5,1,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_10,1,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_10,1,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_10,1,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_10,1,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_10,1,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_10,1,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_15,1,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_15,1,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_15,1,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_15,1,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_15,1,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_15,1,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_20,1,r1,film_dune_part_two_2024,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_20,1,r2,film_oppenheimer_2023,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_20,1,r3,film_parasite_2019,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_20,1,r4,film_banshees_2022,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_20,1,r5,tv_severance_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE
+common_cohort_horizon_6__unified_20,1,r6,tv_the_bear_2022_s1,subscription_view,Unified access counterfactual,O00,0.00,DESIGN_PROTOCOL,A_NOW_COMPOSITE|A_PROMO_TOLERANCE|A_UNIFIED_LICENSE|A_UNIFIED_SERVICE

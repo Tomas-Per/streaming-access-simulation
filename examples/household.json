@@ -1,0 +1,87 @@
+{
+  "id": "smoke_all_six_one_cycle",
+  "horizon_cycles": 1,
+  "future_market": "frozen_snapshot_assumption",
+  "budgets_gbp": [
+    "50.00"
+  ],
+  "requests": [
+    {
+      "id": "r1",
+      "title_id": "film_dune_part_two_2024",
+      "arrival_cycle": 1,
+      "value": "10",
+      "max_deferral": 0
+    },
+    {
+      "id": "r2",
+      "title_id": "film_oppenheimer_2023",
+      "arrival_cycle": 1,
+      "value": "10",
+      "max_deferral": 0
+    },
+    {
+      "id": "r3",
+      "title_id": "film_parasite_2019",
+      "arrival_cycle": 1,
+      "value": "10",
+      "max_deferral": 0
+    },
+    {
+      "id": "r4",
+      "title_id": "film_banshees_2022",
+      "arrival_cycle": 1,
+      "value": "10",
+      "max_deferral": 0
+    },
+    {
+      "id": "r5",
+      "title_id": "tv_severance_2022_s1",
+      "arrival_cycle": 1,
+      "value": "10",
+      "max_deferral": 0
+    },
+    {
+      "id": "r6",
+      "title_id": "tv_the_bear_2022_s1",
+      "arrival_cycle": 1,
+      "value": "10",
+      "max_deferral": 0
+    }
+  ],
+  "money_weight": "1",
+  "delay_discount": "0.8",
+  "unlicensed_aversion": "5",
+  "unlicensed_effort": "1",
+  "legal_interface_cost": "1",
+  "subscription_activation_cost": "1",
+  "legal_only": true,
+  "unlicensed_requests": [],
+  "allow_ads": true,
+  "allow_annual_purchase": false,
+  "prefer_unlicensed_on_tie": false,
+  "initial_prepaid": [],
+  "contract_assumptions": {
+    "O02": {
+      "id": "A_MONTH_APPLE",
+      "statement": "One stylised renewable cycle for direct Apple TV; exact paid expiry and rejoining rules not fully established. Existing prices are not future guarantees."
+    },
+    "O03": {
+      "id": "A_MONTH_BFI",
+      "statement": "Use documented BFI ordinary monthly cancellation/renewal; align actual billing dates to stylised cycles. Source terms are dated September 2017."
+    },
+    "O01": {
+      "id": "A_MONTH_DISNEY",
+      "statement": "Assume the specific Disney+ Standard monthly offer has no longer minimum term. Exclude promotions; exact selected offer commitment remains unconfirmed."
+    },
+    "O05": {
+      "id": "A_MONTH_NOW",
+      "statement": "Use documented Fully Flexible monthly NOW terms, aligned to stylised cycle boundaries; exclude the six-month saver."
+    },
+    "O06": {
+      "id": "A_MONTH_NOW",
+      "statement": "Use documented Fully Flexible monthly NOW terms, aligned to stylised cycle boundaries; exclude the six-month saver."
+    }
+  },
+  "profile_evidence": "Defined synthetic household configuration; preference parameters are not empirically calibrated."
+}
